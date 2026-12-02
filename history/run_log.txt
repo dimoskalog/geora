@@ -1,168 +1,156 @@
 ######## start us-nyc · New York
+######## start us-sf · San Francisco
 
 == NYC DOB NOW permits
-######## start us-sf · San Francisco######## start us-chicago · Chicago
+######## start us-chicago · Chicago
+######## start us-seattle · Seattle######## start us-austin · Austin
 
-######## start us-seattle · Seattle
-######## start us-austin · Austin
 ######## start us-la · Los Angeles
 ######## start us-nola · New Orleans
 ######## start us-cincinnati · Cincinnati
-   Seattle Seattle Building Permits (permit): 1401
+   New Orleans: using dataset aib5-en5t 'Permit Application Data for the Office of Business and External Services'
+   New Orleans New Orleans Building Permits (permit): 4320
+   -> 4320 located events of 4320 rows
+   history: 156 records seen for the first time today (8963 remembered)
+######## done us-nola: 4320 events
+######## start us-montgomery · Montgomery County, MD
+   Seattle Seattle Building Permits (permit): 1428
    2 rows without coordinates: geocoding addresses
    geocode cache: 2 of 2 addresses already known
-   -> 1401 located events of 1401 rows
+   -> 1428 located events of 1428 rows
 
 == Seattle new business licence certificates
-   licences: 1265
-   geocode cache: 868 of 917 addresses already known
-   census geocoded 47 of 49 new addresses
-   located 904 of 917
-   history: 52 records seen for the first time today (3710 remembered)
-######## done us-seattle: 2305 events
-######## start us-montgomery · Montgomery County, MD
-   San Francisco SF Building Permits (permit): 3816
+   Montgomery County, MD: using dataset 7ate-xrxm 'Construction Activities of Commercial Permits'
+   Cincinnati: using dataset uhjb-xac9 'Cincinnati Building Permits'
+   Montgomery County, MD Montgomery County, MD Building Permits (permit): 141
+   -> 122 located events of 141 rows
+   history: 3 records seen for the first time today (872 remembered)
+######## done us-montgomery: 122 events
+######## start us-baton-rouge · Baton Rouge
+   Cincinnati Cincinnati Building Permits (permit): 2439
+   1507 rows without coordinates: geocoding addresses
+   geocode cache: 1507 of 1507 addresses already known
+   -> 2312 located events of 2439 rows
+   history: 0 records seen for the first time today (3687 remembered)
+######## done us-cincinnati: 2312 events
+######## start us-norfolk · Norfolk, VA
+   Norfolk, VA: using dataset fahm-yuh4 'Permits'
+   Austin Austin Issued Construction Permits (permit): 13949
+   5425 rows without coordinates: geocoding addresses
+   geocode cache: 5382 of 5425 addresses already known
+   San Francisco SF Building Permits (permit): 3794
    2 rows without coordinates: geocoding addresses
    geocode cache: 2 of 2 addresses already known
-   -> 3816 located events of 3816 rows
-   Montgomery County, MD: using dataset 7ate-xrxm 'Construction Activities of Commercial Permits'
-   Montgomery County, MD Montgomery County, MD Building Permits (permit): 138
-   -> 119 located events of 138 rows
-   history: 2 records seen for the first time today (869 remembered)
-######## done us-montgomery: 119 events
-######## start us-baton-rouge · Baton Rouge
-   San Francisco SF Registered Business Locations (business): 2619
-   65 rows without coordinates: geocoding addresses
-   geocode cache: 65 of 65 addresses already known
-   -> 1885 located events of 2619 rows
-   San Francisco SF Registered Business Locations (closure): 665
-   16 rows without coordinates: geocoding addresses
-   geocode cache: 16 of 16 addresses already known
-   -> 581 located events of 665 rows
-   history: 5 records seen for the first time today (9885 remembered)
-######## done us-sf: 6282 events
-######## start us-norfolk · Norfolk, VA
-   Cincinnati: using dataset uhjb-xac9 'Cincinnati Building Permits'
-   Norfolk, VA: using dataset fahm-yuh4 'Permits'
-   Baton Rouge: using dataset 7fq7-8j7r 'EBR Building Permits'
-   Los Angeles LADBS Building Permits (permit): 16161
-   -> 16131 located events of 16161 rows
-   Cincinnati Cincinnati Building Permits (permit): 2470
-   1508 rows without coordinates: geocoding addresses
-   geocode cache: 1508 of 1508 addresses already known
-   -> 2342 located events of 2470 rows
-   history: 0 records seen for the first time today (3687 remembered)
-######## done us-cincinnati: 2342 events
-######## start ca-calgary · Calgary
-   Calgary: using dataset c2es-76ed 'Building Permits'
-   Calgary Calgary Building Permits (permit): 5393
-   -> 5393 located events of 5393 rows
-
-== Calgary new business licences
-   Los Angeles LA Active Businesses (business): 3596
-   439 rows without coordinates: geocoding addresses
-   geocode cache: 433 of 439 addresses already known
-   census geocoded 1 of 6 new addresses
-   -> 913 located events of 3596 rows
-
-== Los Angeles new business locations
-   Austin Austin Issued Construction Permits (permit): 13986
-   5425 rows without coordinates: geocoding addresses
-   geocode cache: 5422 of 5425 addresses already known
-   census geocoded 2 of 3 new addresses
-   -> 11523 located events of 13986 rows
-   history: 16 records seen for the first time today (17712 remembered)
-######## done us-austin: 11523 events
-######## start ca-edmonton · Edmonton
-   Norfolk, VA Norfolk, VA Building Permits (permit): 2818
+   -> 3794 located events of 3794 rows
+   Norfolk, VA Norfolk, VA Building Permits (permit): 2775
    167 rows without coordinates: geocoding addresses
-   geocode cache: 165 of 167 addresses already known
-   census geocoded 2 of 2 new addresses
-   -> 2802 located events of 2818 rows
-   history: 108 records seen for the first time today (4250 remembered)
-######## done us-norfolk: 2802 events
+   geocode cache: 166 of 167 addresses already known
+   census geocoded 31 of 43 new addresses
+   -> 11503 located events of 13949 rows
+   history: 169 records seen for the first time today (17881 remembered)
+   census geocoded 1 of 1 new addresses
+   -> 2759 located events of 2775 rows
+   history: 6 records seen for the first time today (4256 remembered)
+######## done us-austin: 11503 events
+######## start ca-calgary · Calgary
+######## done us-norfolk: 2759 events
+######## start ca-edmonton · Edmonton
+   licences: 1265
+   geocode cache: 911 of 914 addresses already known
+   census geocoded 3 of 3 new addresses
+   located 901 of 914
+   history: 55 records seen for the first time today (3765 remembered)
+######## done us-seattle: 2329 events
 ######## start us-boston · Boston
 
 == Boston approved building permits (CKAN)
-   rows: 9271
-   history: 12 records seen for the first time today (13668 remembered)
-######## done us-boston: 9124 events
+   Baton Rouge: using dataset 7fq7-8j7r 'EBR Building Permits'
+   Edmonton: using dataset 24uj-dj8v 'General Building Permits'
+   San Francisco SF Registered Business Locations (business): 2633
+   64 rows without coordinates: geocoding addresses
+   geocode cache: 64 of 64 addresses already known
+   -> 1891 located events of 2633 rows
+   Baton Rouge Baton Rouge Building Permits (permit): 1943
+   6 rows without coordinates: geocoding addresses
+   geocode cache: 6 of 6 addresses already known
+   -> 1860 located events of 1943 rows
+   history: 29 records seen for the first time today (3025 remembered)
+######## done us-baton-rouge: 1860 events
 ######## start us-philly · Philadelphia
 
 == Philadelphia building permits (Carto)
-   rows: 10667
-
-== Philadelphia new business licenses (Carto)
-   rows: 3881
-   history: 22 records seen for the first time today (21806 remembered)
-   licences: 803
-   history: 87 records seen for the first time today (9692 remembered)
-######## done us-philly: 14321 events
+   Edmonton Edmonton Building Permits (permit): 3718
+   -> 2448 located events of 3718 rows
+   history: 0 records seen for the first time today (3942 remembered)
+######## done ca-edmonton: 2448 events
 ######## start us-dc · Washington, DC
 
 == Washington, DC (ArcGIS Hub opendata.dc.gov)
-######## done ca-calgary: 6196 events
+   rows: 10853
+
+== Philadelphia new business licenses (Carto)
+   rows: 3909
+   history: 435 records seen for the first time today (22241 remembered)
+######## done us-philly: 14543 events
 ######## start us-detroit · Detroit
 
 == Detroit (ArcGIS Hub data.detroitmi.gov)
-   Baton Rouge Baton Rouge Building Permits (permit): 1955
-   8 rows without coordinates: geocoding addresses
-   geocode cache: 8 of 8 addresses already known
-   -> 1871 located events of 1955 rows
-   history: 0 records seen for the first time today (2996 remembered)
-######## done us-baton-rouge: 1871 events
+   Calgary: using dataset c2es-76ed 'Building Permits'
+   using 'Building Permits' (1644 records since 2026-09-03) https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_building_permits/FeatureServer/0
+   history: 30 records seen for the first time today (3267 remembered)
+######## done us-detroit: 1644 events
 ######## start us-baltimore · Baltimore
 
 == Baltimore (ArcGIS Hub data.baltimorecity.gov)
-   Edmonton: using dataset 24uj-dj8v 'General Building Permits'
-   locations: 3596
-   history: 708 records seen for the first time today (27208 remembered)
-   New Orleans: using dataset rcm3-fn58 'Permits'
-######## done us-la: 17869 events
+   San Francisco SF Registered Business Locations (closure): 669
+   16 rows without coordinates: geocoding addresses
+   geocode cache: 16 of 16 addresses already known
+   -> 584 located events of 669 rows
+   history: 115 records seen for the first time today (10000 remembered)
+######## done us-sf: 6269 events
 ######## start us-minneapolis · Minneapolis
 
 == Minneapolis (ArcGIS Hub opendata.minneapolismn.gov)
-   New Orleans New Orleans Building Permits (permit): 4005
-   -> 4005 located events of 4005 rows
-   history: 3 records seen for the first time today (8807 remembered)
-######## done us-nola: 4005 events
+   using 'Building Permits in Last 30 Days' (3520 records since 2026-09-03) https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/4
+   Calgary Calgary Building Permits (permit): 5365
+   -> 5365 located events of 5365 rows
+
+== Calgary new business licences
+   using 'CCS_Permits' (9462 records since 2026-09-03) https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/CCS_Permits/FeatureServer/0
+   licences: 798
+   history: 33 records seen for the first time today (9725 remembered)
+######## done ca-calgary: 6163 events
 ######## start us-raleigh · Raleigh
 
 == Raleigh (ArcGIS Hub data-ral.opendata.arcgis.com)
-   using 'CCS_Permits' (9576 records since 2026-09-02) https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/CCS_Permits/FeatureServer/0
-   Edmonton Edmonton Building Permits (permit): 3781
-   -> 2501 located events of 3781 rows
-   history: 0 records seen for the first time today (3942 remembered)
-######## done ca-edmonton: 2501 events
+
+== DC new basic business licences
+   using 'Permits Other Than Buildings' (5459 records since 2026-09-03) https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Permits_Other_Than_Buildings/FeatureServer/0
+   history: 0 records seen for the first time today (23060 remembered)
+######## done us-minneapolis: 9456 events
 ######## start us-charlotte · Charlotte
 
 == Charlotte (ArcGIS Hub data.charlottenc.gov)
-   using 'Building Permits in Last 30 Days' (3375 records since 2026-09-02) https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/4
-   [us-charlotte] FAILED permits: no usable permit layer; tried Special Use Permits: no recent records
-   [us-charlotte] could not reuse published data: https://dimoskalog.github.io/geora/data/us-charlotte/manifest.json -> HTTP 404: <!DOCTYPE html>
-<html>
-  <head>
-    <met
-   [us-charlotte] no events; keeping it off the map
+   [us-boston] FAILED boston: 'result'
+   3609 licences; 1964 after leaving out home rentals
+   geocode cache: 1931 of 1964 addresses already known
+   census geocoded 33 of 33 new addresses
+   located 1220
+   history: 28 records seen for the first time today (1707 remembered)
+   history: 7 records seen for the first time today (14833 remembered)
+######## done us-dc: 4740 events
 ######## start us-columbus · Columbus
 
 == Columbus (ArcGIS Hub opendata.columbus.gov)
-
-== DC new basic business licences
-   3586 licences; 1964 after leaving out home rentals
-   geocode cache: 1961 of 1964 addresses already known
-   census geocoded 3 of 3 new addresses
-   located 1219
-   history: 3 records seen for the first time today (1679 remembered)
-######## done us-dc: 4594 events
+   [us-boston] no events today; keeping the last published data (9124 events, 2026-12-01 00:08 UTC)
 ######## start us-miami · Miami-Dade
 
 == Miami-Dade (ArcGIS Hub gis-mdc.opendata.arcgis.com)
-   history: 10 records seen for the first time today (23060 remembered)
-######## done us-minneapolis: 9570 events
+######## done us-raleigh: 5459 events
 ######## start us-houston · Houston
 
 == Houston (ArcGIS Hub cohgis-mycity.opendata.arcgis.com)
+   using 'Housing and Building Permits 2019-Present' (7209 records since 2026-09-03) https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/3
    [us-houston] FAILED permits: https://cohgis-mycity.opendata.arcgis.com/api/feed/dcat-us/1.1.json -> HTTP 404: {"error":"GWM_0003: You do not have permissions to access this resource or perform this operation."}
    [us-houston] could not reuse published data: https://dimoskalog.github.io/geora/data/us-houston/manifest.json -> HTTP 404: <!DOCTYPE html>
 <html>
@@ -172,372 +160,354 @@
 ######## start us-atlanta · Atlanta
 
 == Atlanta (ArcGIS Hub dpcd-coaplangis.opendata.arcgis.com)
-   using 'Building Permits' (1636 records since 2026-09-02) https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_building_permits/FeatureServer/0
-   using 'Building Permits' (11364 records since 2026-09-02) https://services1.arcgis.com/9yy6msODkIBzkUXU/arcgis/rest/services/Building_Permits/FeatureServer/0
-   using 'Housing and Building Permits 2019-Present' (7174 records since 2026-09-02) https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/3
+   [us-charlotte] FAILED permits: no usable permit layer; tried Special Use Permits: no recent records
+   [us-charlotte] could not reuse published data: https://dimoskalog.github.io/geora/data/us-charlotte/manifest.json -> HTTP 404: <!DOCTYPE html>
+<html>
+  <head>
+    <met
+   [us-charlotte] no events; keeping it off the map
+######## start us-vegas · Las Vegas
+
+== Las Vegas (ArcGIS Hub opendataportal-lasvegas.opendata.arcgis.com)
+   using 'Building Permits' (11169 records since 2026-09-03) https://services1.arcgis.com/9yy6msODkIBzkUXU/arcgis/rest/services/Building_Permits/FeatureServer/0
+   using 'Building Permits ' (15245 records since 2026-09-03) https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0
    [us-atlanta] FAILED permits: no usable permit layer; tried 
-   history: 21 records seen for the first time today (10765 remembered)
    [us-atlanta] could not reuse published data: https://dimoskalog.github.io/geora/data/us-atlanta/manifest.json -> HTTP 404: <!DOCTYPE html>
 <html>
   <head>
     <meta 
    [us-atlanta] no events; keeping it off the map
-######## start us-vegas · Las Vegas
-
-== Las Vegas (ArcGIS Hub opendataportal-lasvegas.opendata.arcgis.com)
-######## done us-baltimore: 7174 events
 ######## start us-tampa · Tampa
 
 == Tampa (ArcGIS Hub city-tampa.opendata.arcgis.com)
-   using 'Permits Other Than Buildings' (5538 records since 2026-09-02) https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Permits_Other_Than_Buildings/FeatureServer/0
-   using 'Building Permits ' (15689 records since 2026-09-02) https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0
-   using 'Single Family Permits' (27 records since 2026-09-02) https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/32
-   history: 0 records seen for the first time today (77 remembered)
-######## done us-tampa: 27 events   history: 1 records seen for the first time today (133 remembered)
-
+   using 'Permits Requiring Allocation' (6447 records since 2026-09-03) https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/PermitsRequiringAllocation_gdb/FeatureServer/0
+   history: 141 records seen for the first time today (10906 remembered)
+######## done us-baltimore: 7209 events
 ######## start us-denver · Denver
 
 == Denver (ArcGIS Hub opendata-geospatialdenver.hub.arcgis.com)
-   history: 0 records seen for the first time today (14826 remembered)
-######## done us-columbus: 11364 events
+   using 'Single Family Permits' (25 records since 2026-09-03) https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/32
+   history: 0 records seen for the first time today (77 remembered)
+######## done us-tampa: 25 events
 ######## start us-sanantonio · San Antonio
 
 == San Antonio (CKAN data.sanantonio.gov)
-######## done us-raleigh: 5538 events
+   history: 0 records seen for the first time today (133 remembered)
+######## done us-columbus: 11169 events
 ######## start us-pittsburgh · Pittsburgh
 
 == Pittsburgh (CKAN data.wprdc.org)
-   using 'Permits Requiring Allocation' (5848 records since 2026-09-02) https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/PermitsRequiringAllocation_gdb/FeatureServer/0
-   using 'PLI Permits / PLI Permits' (2479 records)
-   history: 0 records seen for the first time today (3815 remembered)
-######## done us-pittsburgh: 2479 events
+   [us-denver] FAILED permits: no usable permit layer; tried Demolition Permits: no date field | Commercial Construction Permits: no date field | Residential Construction Permits: no date field | Sewer Use and Drainage Permit Reviewer Areas: no date field
+   [us-denver] no events today; keeping the last published data (158 events, 2026-11-23 22:42 UTC)
 ######## start us-phoenix · Phoenix
 
 == Phoenix (CKAN www.phoenixopendata.com)
-   [us-denver] FAILED permits: no usable permit layer; tried Commercial Construction Permits: no date field | Residential Construction Permits: no date field | Demolition Permits: no date field | Sewer Use and Drainage Permit Reviewer Areas: no date field
-   using 'Building Permits / APPLICATIONS SUBMITTED' (16754 records)
-   [us-phoenix] FAILED permits: no usable permit resource; tried Phoenix, AZ Building Permit Data / Building Permit Data: no date field
-   15715 rows without coordinates: geocoding
-   geocode cache: 15715 of 15715 addresses already known
-   [us-phoenix] could not reuse published data: https://dimoskalog.github.io/geora/data/us-phoenix/manifest.json -> HTTP 404: <!DOCTYPE html>
-<html>
-  <head>
-    <meta 
-   [us-phoenix] no events; keeping it off the map
+   using 'PLI Permits / PLI Permits' (2452 records)
+   history: 0 records seen for the first time today (3815 remembered)
+######## done us-pittsburgh: 2452 events
 ######## start us-sanjose · San Jose
 
 == San Jose (CKAN data.sanjoseca.gov)
-   [us-denver] no events today; keeping the last published data (158 events, 2026-11-23 22:42 UTC)
-######## start us-tx · Texas
-
-== Texas new sales-tax permits (new outlets, statewide)
-   history: 0 records seen for the first time today (14680 remembered)
-######## done us-sanantonio: 10071 events
-######## start us-ny · New York State
-
-== New York State new corporations and LLCs (statewide)
-   using 'Active Building Permits / Active Building Permits' (10886 records)
-   0 events from 10886 rows. roles={'type': None, 'desc': 'WORKDESCRIPTION', 'cost': None, 'addr': None, 'rid': None} date=2026-09-09 coords=None,None sample={'_id': 4088, '_full_text': "'-136918':23 '-5049':9 '0':48 '00':43,44 '1':25,46 '100':31 '12':42 '1623':2 '2':26 '2026':22 '2205439':49 '3518':47 '44602043':10 '9/9/2026':41 '95125':8 'active':1 'additions/alterations':37 'am':45 'amy':20 'and':19 'b':30,39 'b-complete':38 'ca':7 'chris':14 'complete':40 'custom':11 'detached':28 'dwellings':29 'exteriors':12 'family':27,36 'inc':13 'j':18,21 'jos
-   [us-sanjose] could not reuse published data: https://dimoskalog.github.io/geora/data/us-sanjose/manifest.json -> HTTP 404: <!DOCTYPE html>
-<html>
-  <head>
-    <meta 
-   [us-sanjose] no events; keeping it off the map
-######## start us-co · Colorado
-
-== Colorado new business registrations (statewide)
-   history: 0 records seen for the first time today (6476 remembered)
-######## done us-miami: 5848 events
-######## start fr · France
-
-== France BODACC (sales of businesses, insolvencies, creations, removals)
-   Ventes et cessions: 5614 notices
-   permits: 13178
-   geocode cache: 13178 of 13178 addresses already known
-   sales-tax permits: 11715 located of 13178
-
-== Texas liquor licences (TABC): pending applications and new licences
-   Procédures collectives: 15000 notices
-   new entities: 18677
-   sample: {'dos_process_address_1': '418 Broadway', 'dos_process_address_2': 'STE R', 'dos_process_city': 'Albany', 'dos_process_state': 'NY', 'registered_agent_address_1': '418 Broadway', 'registered_agent_address_2': 'STE R', 'registered_agent_city': 'Albany', 'registered_agent_state': 'NEW YORK'}
-   geocode cache: 18018 of 18140 addresses already known
-   census geocoded 113 of 122 new addresses
-   pending: 777
-   new entities: 16953 located of 18140
-   history: 1 records seen for the first time today (3237 remembered)
-######## done us-detroit: 1636 events
-######## start gb-london · London
-
-== UK FSA food hygiene: London
-   history: 143 records seen for the first time today (45265 remembered)
-######## done us-ny: 16946 events
-######## start gb-se · South East England
-
-== UK FSA food hygiene: South East
-   issued: 2404
-   geocode cache: 776 of 777 addresses already known
-   census geocoded 1 of 1 new addresses
-   pending: 626 located of 777
-   geocode cache: 2404 of 2404 addresses already known
-   issued: 1962 located of 2404
-   history: 2 records seen for the first time today (41998 remembered)
-######## done us-tx: 14198 events
-######## start gb-east · East of England
-
-== UK FSA food hygiene: East Counties
-   Créations: 25000 notices
-   entities: 13432
-   geocode cache: 11780 of 11949 addresses already known
-   census geocoded 153 of 169 new addresses
-   registrations: 10986 located of 11949
-   history: 218 records seen for the first time today (28945 remembered)
-######## done us-co: 10978 events
-######## start gb-em · East Midlands
-
-== UK FSA food hygiene: East Midlands
-   Radiations: 10000 notices
-   geocoded 4832 of 5000
-   0 events from 15689 rows. roles={'type': 'WORKTYPE', 'desc': None, 'cost': None, 'addr': None, 'rid': None} date=2026-11-27 coords=None,None sample={'APNO': 'R26-15026', 'APBLDGKEY': 1589047, 'APTYPE': 'Res', 'WORKTYPE': 'OTC', 'APPLICANT': 'ION SOLAR', 'APL_ADDRESS': '4120 LOSEE RD NORTH LAS VEGAS', 'BLDGAPPLSTATUS': 'Issued', 'ISSDTTM': 1795737600000, 'DECLVLTN': 4928, 'CALCVLTN': 0, 'STNO': 5333, 'PREDIR': None, 'STNAME': 'WHITE COYOTE', 'SUFFIX': 'PL', 'POSTDIR': None, 'STSUB': None, 'SUBDIVCODEADR': 60081, 'PRCLID': 12534613045, 'SUBDIV'
+   0 events from 15245 rows. roles={'type': 'WORKTYPE', 'desc': None, 'cost': None, 'addr': None, 'rid': None} date=2026-11-27 coords=None,None sample={'APNO': 'R26-15026', 'APBLDGKEY': 1589047, 'APTYPE': 'Res', 'WORKTYPE': 'OTC', 'APPLICANT': 'ION SOLAR', 'APL_ADDRESS': '4120 LOSEE RD NORTH LAS VEGAS', 'BLDGAPPLSTATUS': 'Issued', 'ISSDTTM': 1795737600000, 'DECLVLTN': 4928, 'CALCVLTN': 0, 'STNO': 5333, 'PREDIR': None, 'STNAME': 'WHITE COYOTE', 'SUFFIX': 'PL', 'POSTDIR': None, 'STSUB': None, 'SUBDIVCODEADR': 60081, 'PRCLID': 12534613045, 'SUBDIV'
    [us-vegas] could not reuse published data: https://dimoskalog.github.io/geora/data/us-vegas/manifest.json -> HTTP 404: <!DOCTYPE html>
 <html>
   <head>
     <meta ht
    [us-vegas] no events; keeping it off the map
+######## start us-tx · Texas
+
+== Texas new sales-tax permits (new outlets, statewide)
+   history: 691 records seen for the first time today (7167 remembered)
+######## done us-miami: 6447 events
+######## start us-ny · New York State
+
+== New York State new corporations and LLCs (statewide)
+   permits: 13178
+   geocode cache: 13178 of 13178 addresses already known
+   sales-tax permits: 11715 located of 13178
+
+== Texas liquor licences (TABC): pending applications and new licences
+   pending: 752
+   issued: 2403
+   geocode cache: 730 of 752 addresses already known
+   census geocoded 17 of 22 new addresses
+   pending: 601 located of 752
+   geocode cache: 2401 of 2403 addresses already known
+   census geocoded 2 of 2 new addresses
+   issued: 1963 located of 2403
+   history: 50 records seen for the first time today (42048 remembered)
+######## done us-tx: 14173 events
+######## start us-co · Colorado
+
+== Colorado new business registrations (statewide)
+   [us-sanjose] FAILED permits: 'result'
+   [us-sanjose] could not reuse published data: https://dimoskalog.github.io/geora/data/us-sanjose/manifest.json -> HTTP 404: <!DOCTYPE html>
+<html>
+  <head>
+    <meta 
+   [us-sanjose] no events; keeping it off the map
+######## start fr · France
+
+== France BODACC (sales of businesses, insolvencies, creations, removals)
+   entities: 13894
+   geocode cache: 11831 of 12334 addresses already known
+   Ventes et cessions: 5765 notices
+   new entities: 19472
+   sample: {'dos_process_address_1': '110 Genesee St., Ste 200', 'dos_process_city': 'Auburn', 'dos_process_state': 'NY'}
+   geocode cache: 18271 of 18905 addresses already known
+   [us-sanantonio] FAILED permits: 'result'
+   [us-sanantonio] no events today; keeping the last published data (10071 events, 2026-12-01 00:08 UTC)
+######## start gb-london · London
+
+== UK FSA food hygiene: London
+   Procédures collectives: 15000 notices
+   census geocoded 458 of 503 new addresses
+   registrations: 11342 located of 12334
+   history: 588 records seen for the first time today (29533 remembered)
+######## done us-co: 11333 events
+######## start gb-se · South East England
+
+== UK FSA food hygiene: South East
+   census geocoded 591 of 634 new addresses
+   new entities: 17675 located of 18905
+   history: 890 records seen for the first time today (46155 remembered)
+######## done us-ny: 17668 events
+######## start gb-east · East of England
+
+== UK FSA food hygiene: East Counties
+   Créations: 25000 notices
+   permits: 43377
+
+== NYC restaurant inspections
+   Radiations: 10000 notices
+   [us-phoenix] FAILED permits: 'result'
+   [us-phoenix] could not reuse published data: https://dimoskalog.github.io/geora/data/us-phoenix/manifest.json -> HTTP 404: <!DOCTYPE html>
+<html>
+  <head>
+    <meta 
+   [us-phoenix] no events; keeping it off the map
+######## start gb-em · East Midlands
+
+== UK FSA food hygiene: East Midlands
+   inspection rows: 24858
+   new restaurant rows: 4136
+
+== NYC ACRIS deeds and mortgages (published with a 2-3 month delay)
+   documents: 30000
+   geocoded 4832 of 5000
+   geocoded 9633 of 10000
+   geocoded 14487 of 15000
+   geocoded 19276 of 20000
+   Los Angeles LADBS Building Permits (permit): 15868
+   -> 15838 located events of 15868 rows
+   geocoded 24193 of 25000
+   Chicago Chicago Building Permits (permit): 8011
+   102 rows without coordinates: geocoding addresses
+   geocode cache: 99 of 102 addresses already known
+   census geocoded 3 of 3 new addresses
+   -> 7999 located events of 8011 rows
+   geocoded 29137 of 30000
+   Chicago Chicago Business Licenses (business): 1742
+   228 rows without coordinates: geocoding addresses
+   geocode cache: 226 of 228 addresses already known
+   census geocoded 1 of 2 new addresses
+   -> 1524 located events of 1742 rows
+   geocoded 34081 of 35000
+   Chicago Chicago Food Inspections (inspection): 2964
+   16 rows without coordinates: geocoding addresses
+   geocode cache: 16 of 16 addresses already known
+   -> 2952 located events of 2964 rows
+   history: 225 records seen for the first time today (20187 remembered)
+######## done us-chicago: 12475 events
 ######## start gb-wm · West Midlands
 
 == UK FSA food hygiene: West Midlands
-   geocoded 9673 of 10000
-   geocoded 14526 of 15000
-   geocoded 19322 of 20000
-   East Midlands: 35 authorities, 3968 events (1578 new businesses awaiting inspection)
+   Los Angeles LA Active Businesses (business): 3540
+   433 rows without coordinates: geocoding addresses
+   geocode cache: 433 of 433 addresses already known
+   -> 899 located events of 3540 rows
 
-== Companies House: companies incorporated in the last 30 days
-   geocoded 24252 of 25000
-   geocoded 29203 of 30000
-   geocoded 34129 of 35000
-   East Counties: 45 authorities, 5105 events (1547 new businesses awaiting inspection)
-   geocoded 39078 of 40000
-   incorporated: 60539
-   with a postcode, after leaving out shared formation-agent addresses: 44499
-   London: 33 authorities, 9504 events (3914 new businesses awaiting inspection)
-   geocoded 44005 of 45000
-   South East: 64 authorities, 7154 events (2036 new businesses awaiting inspection)
-   West Midlands: 30 authorities, 6552 events (3329 new businesses awaiting inspection)
-   geocoded 48893 of 50000
-   geocoded 53783 of 55000
-   geocoded 54219 of 55448
+== Los Angeles new business locations
+   locations: 3540
+   history: 0 records seen for the first time today (27208 remembered)
+######## done us-la: 17549 events
+######## start gb-nw · North West England
+
+== UK FSA food hygiene: North West
+   geocoded 39015 of 40000
+   geocoded 43976 of 45000
+   geocoded 48755 of 50000
+   geocoded 53658 of 55000
+   geocoded 54185 of 55542
 
 == France Alim'confiance (food safety inspections)
-   inspections: 9416
+   inspections: 9589
 
 == SIRENE skipped (no INSEE_KEY secret)
 
 == France Sitadel building permits (homes, commercial space, demolitions)
-   by region: East Midlands 2697, East of England 4038, London 10811, North East 1384, North West 5439, Northern Ireland 668, Scotland 2508, South East 5556, South West 2511, Wales 1265, West Midlands 4350, Yorkshire and The Humber 3099
-   history: 148 records seen for the first time today (12805 remembered)
-   history: 203 records seen for the first time today (17808 remembered)
-   history: 248 records seen for the first time today (20465 remembered)
-   history: 323 records seen for the first time today (25140 remembered)
-   history: 601 records seen for the first time today (42017 remembered)
-######## done gb-em: 6665 events
-######## start gb-nw · North West England
-
-== UK FSA food hygiene: North West
-######## done gb-east: 9143 events
+   logements: 32385 rows (data up to 2026-10-31)
+   locaux: 17445 rows (data up to 2026-10-31)
+   demolir: 6205 rows (data up to 2026-10-31)
+   permits kept: 17310
+   geocoded 4821 of 5000
+   geocoded 9468 of 10000
+   geocoded 14338 of 15000
+   geocoded 15731 of 16421
+   located 15731
+   history: 6310 records seen for the first time today (259685 remembered)
+######## done fr: 76936 events
 ######## start gb-ne · North East England
 
 == UK FSA food hygiene: North East
-######## done gb-wm: 10902 events
+   FSA authority Barnet skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=89&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Brent skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=91&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Bexley skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=90&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Adur skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=277&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Basingstoke and Deane skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=238&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Ashford skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=249&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Babergh skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=35&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Bedford skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=42&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Basildon skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=6&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"Th
+   FSA authority Braintree skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=7&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"Th
+   FSA authority Amber Valley skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=48&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Ashfield skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=77&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Bassetlaw skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=78&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Barking and Dagenham skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=88&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Blaby skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=56&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Arun skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=278&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Bromsgrove skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=355&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Cannock Chase skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=361&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Coventry skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=375&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Blackburn skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=195&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Burnley skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=164&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Birmingham skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=374&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Bolton skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=176&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Darlington skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=131&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Gateshead skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=121&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Hartlepool skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=128&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Blackpool skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=196&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Bracknell Forest skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=289&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Bromley skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=92&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Bolsover skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=49&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Croydon skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=94&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Buckinghamshire skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=229&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Broadland skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=29&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Charnwood skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=57&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Brighton and Hove skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=286&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Durham skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=126&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority City of London Corporation skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=95&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Camden skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=93&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Broxtowe skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=79&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Dudley skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=376&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Broxbourne skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=18&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   [us-nyc] FAILED property_records: https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=bbl+in+%283007860045%2C3007890045%2C3007910045%2C3007920005%2C3007920007%2C3007920053%2C3007930028%2C3007930029%2C3007931011%2C3007931408 -> HTTP 503: {"message":"Service unavailable","errorCode":"service-unavailable","data":{}}
+
+== NYC new premises licences (DCWP)
+   FSA authority Herefordshire skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=383&pageSize=5000&pageNumber=1 -> HTTP 500: {"Message":"
+   FSA authority Bury skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=177&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   licences: 1785
+   history: 637 records seen for the first time today (115660 remembered)
+######## done us-nyc: 55604 events
 ######## start gb-yh · Yorkshire
 
 == UK FSA food hygiene: Yorkshire and Humberside
-######## done gb-se: 12710 events
+   FSA authority Boston skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=63&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Canterbury City skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=250&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Brentwood skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=8&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"Th
+   FSA authority Lichfield skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=363&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Breckland skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=28&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Cheshire West and Chester skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=192&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority East Staffordshire skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=362&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Newcastle Upon Tyne skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=122&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Cheshire East skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=191&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Cherwell skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=261&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Enfield skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=97&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Chorley skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=165&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Chichester skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=279&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Greenwich skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=98&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Ealing skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=96&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Chesterfield skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=50&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority North Tyneside skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=123&pageSize=5000&pageNumber=1 -> HTTP 500: {"Message":"
+   FSA authority Middlesbrough skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=401&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Northumberland skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=127&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Cambridge City skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=1&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"Th
+   FSA authority Malvern Hills skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=356&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Castle Point skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=9&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"Th
+   FSA authority Cumberland skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=158&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Hackney skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=99&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Derbyshire Dales skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=55&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Dartford skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=251&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Crawley skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=280&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Chelmsford skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=10&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Derby City skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=84&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Calderdale skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=394&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Doncaster skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=395&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority East Lindsey skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=64&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Fylde skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=166&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority North Warwickshire skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=369&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Barnsley skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=392&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Bradford skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=393&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Newcastle-Under-Lyme skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=364&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Halton skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=193&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Central Bedfordshire skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=43&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Haringey skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=101&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Redcar and Cleveland skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=129&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Hammersmith and Fulham skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=100&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority River Tees skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=408&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Hyndburn skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=167&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Dover skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=252&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Dacorum skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=19&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Nuneaton and Bedworth skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=370&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority East Hampshire skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=239&pageSize=5000&pageNumber=1 -> HTTP 502: <html>
+<hea
+   FSA authority Havering skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=103&pageSize=5000&pageNumber=1 -> HTTP 502: <html>
+<hea
+   FSA authority Stockton On Tees skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=130&pageSize=5000&pageNumber=1 -> HTTP 502: <html>
+<hea
+   FSA authority Eastbourne skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=233&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Rugby skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=371&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Kirklees skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=396&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Sunderland skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=125&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   North East: 13 authorities, 81 events (22 new businesses awaiting inspection)
+
+== Companies House: companies incorporated in the last 30 days
+   FSA authority Sandwell skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=377&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   incorporated: 60061
+   with a postcode, after leaving out shared formation-agent addresses: 44080
+   FSA authority Fareham skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=241&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Islington skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=106&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   by region: East Midlands 2653, East of England 3974, London 10678, North East 1363, North West 5369, Northern Ireland 665, Scotland 2537, South East 5510, South West 2498, Wales 1253, West Midlands 4350, Yorkshire and The Humber 3061
+   history: 76 records seen for the first time today (7111 remembered)
+######## done gb-ne: 1444 events
 ######## start gb-sw · South West England
 
 == UK FSA food hygiene: South West
-   Chicago Chicago Building Permits (permit): 8022
-   99 rows without coordinates: geocoding addresses
-   geocode cache: 99 of 99 addresses already known
-   -> 8010 located events of 8022 rows
-######## done gb-london: 20315 events
-######## start gb-wales · Wales
-
-== UK FSA food hygiene: Wales
-   Chicago Chicago Business Licenses (business): 1749
-   230 rows without coordinates: geocoding addresses
-   geocode cache: 230 of 230 addresses already known
-   -> 1528 located events of 1749 rows
-   logements: 32414 rows (data up to 2026-10-31)
-   Chicago Chicago Food Inspections (inspection): 3008
-   16 rows without coordinates: geocoding addresses
-   geocode cache: 16 of 16 addresses already known
-   -> 2996 located events of 3008 rows
-   history: 17 records seen for the first time today (19962 remembered)
-######## done us-chicago: 12534 events
-######## start gb-scotland · Scotland
-
-== UK FSA food hygiene: Scotland
-   locaux: 17470 rows (data up to 2026-10-31)
-   demolir: 6213 rows (data up to 2026-10-31)
-   permits kept: 17324
-   geocoded 4828 of 5000
-   North East: 13 authorities, 2417 events (723 new businesses awaiting inspection)
-   history: 77 records seen for the first time today (7035 remembered)
-######## done gb-ne: 3801 events
-######## start gb-ni · Northern Ireland
-
-== UK FSA food hygiene: Northern Ireland
-   Yorkshire and Humberside: 16 authorities, 5446 events (2663 new businesses awaiting inspection)
-   history: 162 records seen for the first time today (15435 remembered)
-######## done gb-yh: 8545 events
-######## start no · Norway
-
-== Norway: new business locations (Enhetsregisteret sub-units)
-   geocoded 9475 of 10000
-   new sub-units: 7510
-   Wales: 22 authorities, 3259 events (1360 new businesses awaiting inspection)
-   history: 66 records seen for the first time today (8048 remembered)
-######## done gb-wales: 4524 events
-######## start dk · Denmark
-
-== Denmark smiley food controls
-   geocoded 14346 of 15000
-   South West: 27 authorities, 4693 events (1424 new businesses awaiting inspection)
-   history: 132 records seen for the first time today (13424 remembered)
-######## done gb-sw: 7204 events
-######## start fi · Finland
-
-== Finland: companies registered in the last 30 days (PRH)
-   https://pub.fvst.dk/publikationer/Smileydata.xml: 59921860 bytes
-   totalResults: 1883, page size 100
-   geocoded 15751 of 16433
-   Northern Ireland: 11 authorities, 1493 events (247 new businesses awaiting inspection)
-   history: 22 records seen for the first time today (3905 remembered)
-   located 15751
-######## done gb-ni: 2161 events
-######## start ee · Estonia
-
-== Estonia: companies first entered in the last 30 days (e-Business Register)
-   58911 businesses, 10547 controls in the last 90 days (date sample: '10/29/2026')
-   history: 16741 records seen for the first time today (253375 remembered)
-   GeoNames postcode centres: 1159
-   located 10547
-   history: 154 records seen for the first time today (17719 remembered)
-######## done dk: 10547 events
-######## start ca-vancouver · Vancouver
-
-== Vancouver issued building permits
-   North West: 35 authorities, 7824 events (3461 new businesses awaiting inspection)
-   history: 303 records seen for the first time today (25057 remembered)
-######## done gb-nw: 13263 events
-######## start ca-winnipeg · Winnipeg
-
-== Winnipeg building permits
-   rows: 382025; columns: ['nimi', 'ariregistri_kood', 'ettevotja_oiguslik_vorm', 'ettevotja_oigusliku_vormi_alaliik', 'kmkr_nr', 'ettevotja_staatus', 'ettevotja_staatus_tekstina', 'ettevotja_esmakande_kpv', 'ettevotja_aadress', 'asukoht_ettevotja_aadressis', 'asukoha_ehak_kood', 'asukoha_ehak_tekstina', 'indeks_ettevotja_aadressis', 'ads_adr_id', 'ads_ads_oid', 'ads_normaliseeritud_taisaadress', 'teabesysteemi_link']
-   new: 2067; after leaving out shared virtual-office addresses: 1689
-   Scotland: 32 authorities, 9856 events (6794 new businesses awaiting inspection)
-   history: 165 records seen for the first time today (18670 remembered)
-######## done fr: 76841 events
-######## start sg · Singapore
-
-== Singapore newly registered entities (ACRA)
-   971 permits
-   history: 10 records seen for the first time today (1437 remembered)
-######## done ca-vancouver: 966 events
-######## start ch · Switzerland
-
-== Switzerland SHAB commercial register: new entries and deletions
-######## done gb-scotland: 12364 events
-######## start ie · Ireland
-
-== Ireland national planning applications
-   fields: OBJECTID, PlanningAuthority, ApplicationNumber, DevelopmentDescription, DevelopmentAddress, DevelopmentPostcode, ITMEasting, ITMNorthing, ApplicationStatus, ApplicationType, ApplicantForename, ApplicantSurname, ApplicantAddress, Decision, LandUseCode, AreaofSite, NumResidentialUnits, OneOffHouse, FloorArea, ReceivedDate, WithdrawnDate, DecisionDate, DecisionDueDate, GrantDate, ExpiryDate, AppealRefNumber, AppealStatus, AppealDecision, AppealDecisionDate, AppealSubmittedDate, FIRequestDate, FIRecDate, LinkAppDetails, OneOffKPI, ETL_DATE, SiteId, ORIG_FID
-   7479 applications
-   permits: 1776
-   history: 0 records seen for the first time today (3138 remembered)
-   history: 0 records seen for the first time today (11598 remembered)######## done ca-winnipeg: 1771 events
-######## start ca-montreal · Montréal
-
-== Montreal building permits
-
-######## done ie: 7479 events
-######## start es-madrid · Madrid
-
-== Madrid urban planning licences granted
-   new: 2027; after leaving out shared corporate-secretary addresses: 1347
-   address points: 214303; columns: ['COD_VIA', 'VIA_CLASE', 'VIA_PAR', 'VIA_NOMBRE', 'VIA_NOMBRE_ACENTOS', 'CLASE_APP', 'NUMERO', 'CALIFICADOR', 'TIPO_NDP', 'COD_NDP', 'DISTRITO', 'BARRIO', 'COD_POSTAL', 'UTMX_ED', 'UTMY_ED', 'UTMX_ETRS', 'UTMY_ETRS', 'LATITUD', 'LONGITUD', 'ANGULO_ROTULACION']
-   sample address point: ['31076880', '448983,15', '4476500,95', "40°26'15.32'' N", "3°36'5.49'' W"]
-   licences in the last 180 days: 1527, located 1479 (latest 2026-10-30)
-   history: 0 records seen for the first time today (1913 remembered)
-######## done es-madrid: 1479 events
-######## start us-ct · Connecticut
-
-== Connecticut business registry: new registrations
-   registrations: 3607
-   3279 with a street address (shared registered-agent addresses left out)
-   geocode cache: 3211 of 3279 addresses already known
-   census geocoded 67 of 68 new addresses
-   located 3188
-   history: 71 records seen for the first time today (8524 remembered)
-######## done us-ct: 3188 events
-######## start lv · Latvia
-
-== Latvia Register of Enterprises: new registrations
-   sql not available (https://donnees.montreal.ca/api/3/action/datastore_search_sql?sql=SELECT+%2A+FROM+%225232a72d-235a-4); paging newest first
-   register rows: 490848; columns: ['regcode', 'sepa', 'name', 'name_before_quotes', 'name_in_quotes', 'name_after_quotes', 'without_quotes', 'regtype', 'regtype_text', 'type', 'type_text', 'registered', 'terminated', 'closed', 'address', 'index', 'addressid', 'region', 'city', 'atvk', 'reregistration_term']
-   new: 867 (shared addresses left out)
-   postcode layer postialue:pno_2026: 3018 areas
-   postcode properties: id, objectid, posti_alue, vuosi, nimi, namn, kunta, kuntanro, pinta_ala
-   companies: 1883; postcode areas: 3018
-   located 1849
-   history: 8 records seen for the first time today (5103 remembered)
-######## done fi: 1849 events
-######## start au-melbourne · Melbourne
-
-== Melbourne development activity monitor
-   5206 permits
-   history: 0 records seen for the first time today (7870 remembered)
-######## done ca-montreal: 5203 events
-######## start nl · Netherlands
-
-== Netherlands: buildings under construction (BAG)
-   319 projects
-   history: 0 records seen for the first time today (333 remembered)
-######## done au-melbourne: 319 events
-   building addresses: 611479; columns: ['KODS', 'TIPS_CD', 'STATUSS', 'APSTIPR', 'APST_PAK', 'VKUR_CD', 'VKUR_TIPS', 'NOSAUKUMS', 'SORT_NOS', 'ATRIB', 'PNOD_CD', 'DAT_SAK', 'DAT_MOD', 'DAT_BEIG', 'FOR_BUILD', 'PLAN_ADR', 'STD', 'KOORD_X', 'KOORD_Y', 'DD_N', 'DD_E']
-   located 362
-   history: 25 records seen for the first time today (1001 remembered)
-######## done lv: 362 events
-   publications: 4806 new, 2940 deletions
-   located 1689
-   history: 2 records seen for the first time today (4519 remembered)
-######## done ee: 1689 events
-   located 0
-   [sg] no events today; keeping the last published data (2149 events, 2026-11-24 21:26 UTC)
-   permits: 43459
-
-== NYC restaurant inspections
-   inspection rows: 25267
-   new restaurant rows: 4106
-
-== NYC ACRIS deeds and mortgages (published with a 2-3 month delay)
-   documents: 30000
-   49311 buildings under construction
-   history: 44 records seen for the first time today (55189 remembered)
-######## done nl: 49311 events
-   exact addresses: 1510; postcode fallback for 2024 postcodes
-   located 7658 of 7746
-   history: 771 records seen for the first time today (17364 remembered)
-######## done ch: 7658 events
-   documents 30000, lots 24167, located 16633 + condo blocks 1981
-
-== NYC new premises licences (DCWP)
-   licences: 1802
-   history: 417 records seen for the first time today (115023 remembered)
-######## done us-nyc: 88899 events
-   located 3557 of 6902
-   history: 325 records seen for the first time today (17707 remembered)
-######## done no: 3557 events
-   US geocode cache: 138705 addresses saved
-
-Done in 23.7 min: us-nyc 88899, us-sf 6282, us-chicago 12534, us-seattle 2305, us-austin 11523, us-la 17869, us-nola 4005, us-cincinnati 2342, us-montgomery 119, us-baton-rouge 1871, us-norfolk 2802, ca-calgary 6196, ca-edmonton 2501, us-boston 9124, us-philly 14321, us-dc 4594, us-detroit 1636, us-baltimore 7174, us-minneapolis 9570, us-raleigh 5538, us-columbus 11364, us-miami 5848, us-tampa 27, us-denver 158, us-sanantonio 10071, us-pittsburgh 2479, us-tx 14198, us-ny 16946, us-co 10978, fr 76841, gb-london 20315, gb-se 12710, gb-east 9143, gb-em 6665, gb-wm 10902, gb-nw 13263, gb-ne 3801, gb-yh 8545, gb-sw 7204, gb-wales 4524, gb-scotland 12364, gb-ni 2161, no 3557, dk 10547, fi 1849, ee 1689, ca-vancouver 966, ca-winnipeg 1771, sg 2149, ch 7658, ie 7479, ca-montreal 5203, es-madrid 1479, us-ct 3188, lv 362, au-melbourne 319, nl 49311
+   FSA authority Leicester City skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=85&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Kingston-Upon-Thames skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=108&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Pendle skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=169&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Epsom and Ewell skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=267&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Hounslow skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=105&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Folkestone and Hythe skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=256&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Manchester skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=180&pageSize=5000&pageNumber=2 -> HTTP 429: {"Message":"
+   FSA authority Epping Forest skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=12&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Harlow skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=13&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Gosport skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=242&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Leeds skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=397&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Newark and Sherwood skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=82&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Ribble Valley skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=171&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Kensington and Chelsea skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=107&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Fenland skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=3&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"Th
+   FSA authority Preston skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=170&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Stoke-On-Trent skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=382&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Melton skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=60&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Staffordshire Moorlands skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=367&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority North Yorkshire skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=385&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Mansfield skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=81&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority Stafford skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=366&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Great Yarmouth skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=30&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"T
+   FSA authority North Lincolnshire skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=403&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Rotherham skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=398&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Stratford-on-Avon skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=372&pageSize=5000&pageNumber=1 -> HTTP 429: {"Message":"
+   FSA authority Lambeth skipped: https://api.ratings.food.gov.uk/Establishments?localAuthorityId=109&pageSize=5000&pageNumber=1 -> HTTP 504: <html>
+<hea

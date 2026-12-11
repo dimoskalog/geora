@@ -2,132 +2,150 @@
 
 == NYC DOB NOW permits
 ######## start us-sf · San Francisco
-######## start us-chicago · Chicago######## start us-seattle · Seattle
+######## start us-chicago · Chicago
+######## start us-seattle · Seattle
 ######## start us-austin · Austin
 ######## start us-la · Los Angeles
-
 ######## start us-nola · New Orleans
 ######## start us-cincinnati · Cincinnati
-   Austin Austin Issued Construction Permits (permit): 14006
-   5429 rows without coordinates: geocoding addresses
-   geocode cache: 5391 of 5429 addresses already known
-   Chicago Chicago Building Permits (permit): 7939
-   Los Angeles LADBS Building Permits (permit): 15602
-   110 rows without coordinates: geocoding addresses
-   geocode cache: 110 of 110 addresses already known
-   -> 7928 located events of 7939 rows
-   -> 15577 located events of 15602 rows
-   Seattle Seattle Building Permits (permit): 1379
+   Cincinnati: using dataset uhjb-xac9 'Cincinnati Building Permits'
+   New Orleans: using dataset 72f9-bi28 'Permits - BLDS'
+   Cincinnati Cincinnati Building Permits (permit): 2396
+   1654 rows without coordinates: geocoding addresses
+   geocode cache: 1654 of 1654 addresses already known
+   -> 2254 located events of 2396 rows
+   history: 0 records seen for the first time today (3834 remembered)
+######## done us-cincinnati: 2254 events
+######## start us-montgomery · Montgomery County, MD
+   Montgomery County, MD: using dataset 7ate-xrxm 'Construction Activities of Commercial Permits'
+   New Orleans New Orleans Building Permits (permit): 2399
+   2399 rows without coordinates: geocoding addresses
+   geocode cache: 2282 of 2399 addresses already known
+   San Francisco SF Building Permits (permit): 3815
+   Montgomery County, MD Montgomery County, MD Building Permits (permit): 130
+   -> 115 located events of 130 rows
+   1 rows without coordinates: geocoding addresses
+   geocode cache: 1 of 1 addresses already known
+   -> 3815 located events of 3815 rows
+   history: 2 records seen for the first time today (896 remembered)
+######## done us-montgomery: 115 events
+######## start us-baton-rouge · Baton Rouge
+   census geocoded 114 of 117 new addresses
+   -> 2256 located events of 2399 rows
+   history: 76 records seen for the first time today (9505 remembered)
+######## done us-nola: 2256 events
+######## start us-norfolk · Norfolk, VA
+   Norfolk, VA: using dataset fahm-yuh4 'Permits'
+   San Francisco SF Registered Business Locations (business): 2788
+   71 rows without coordinates: geocoding addresses
+   geocode cache: 69 of 71 addresses already known
+   census geocoded 1 of 2 new addresses
+   -> 2039 located events of 2788 rows
+   Norfolk, VA Norfolk, VA Building Permits (permit): 2816
+   185 rows without coordinates: geocoding addresses
+   geocode cache: 185 of 185 addresses already known
+   -> 2796 located events of 2816 rows
+   history: 0 records seen for the first time today (4550 remembered)
+   Chicago Chicago Building Permits (permit): 7962
+   108 rows without coordinates: geocoding addresses
+   geocode cache: 107 of 108 addresses already known
+######## done us-norfolk: 2796 events
+######## start ca-calgary · Calgary
+   Seattle Seattle Building Permits (permit): 1404
    2 rows without coordinates: geocoding addresses
    geocode cache: 2 of 2 addresses already known
-   -> 1379 located events of 1379 rows
+   -> 1404 located events of 1404 rows
 
 == Seattle new business licence certificates
-   Cincinnati: using dataset uhjb-xac9 'Cincinnati Building Permits'
-   New Orleans: using dataset rcm3-fn58 'Permits'
-   licences: 1264
-   geocode cache: 909 of 921 addresses already known
-   census geocoded 24 of 38 new addresses
-   -> 11612 located events of 14006 rows
-   history: 228 records seen for the first time today (19120 remembered)
-   Los Angeles LA Active Businesses (business): 3162
-   375 rows without coordinates: geocoding addresses
-   geocode cache: 375 of 375 addresses already known
-   -> 815 located events of 3162 rows
-
-== Los Angeles new business locations
-######## done us-austin: 11612 events
-######## start us-montgomery · Montgomery County, MD
-   Cincinnati Cincinnati Building Permits (permit): 2430
-   1655 rows without coordinates: geocoding addresses
-   geocode cache: 1632 of 1655 addresses already known
-   Chicago Chicago Business Licenses (business): 1701
-   200 rows without coordinates: geocoding addresses
-   geocode cache: 195 of 200 addresses already known
-   Montgomery County, MD: using dataset jf73-mva3 'Sewage Disposal Permits'
-   census geocoded 12 of 12 new addresses
-   located 908 of 921
-   history: 13 records seen for the first time today (3926 remembered)
-######## done us-seattle: 2287 events
-######## start us-baton-rouge · Baton Rouge
-   census geocoded 0 of 5 new addresses
-   census response sample: "1","7705 W 98TH ST, Chicago, IL, ","No_Match" | "2","6 W BOULDER CT  C, Chicago, IL, ","No_Match" | "3","120  TOUHY CT, Chicago, IL, ","No_Match" | "4","4003  TYLER, Chicago, IL, ","No_Match" | "5","800  CEDAR TER, Chicago, IL, ","No_Match" | 
-   -> 1511 located events of 1701 rows
-   locations: 3162
-   history: 0 records seen for the first time today (28363 remembered)
-######## done us-la: 17123 events
-######## start us-norfolk · Norfolk, VA
-   census geocoded 21 of 23 new addresses
-   -> 2288 located events of 2430 rows
-   history: 26 records seen for the first time today (3834 remembered)
-######## done us-cincinnati: 2288 events
-######## start ca-calgary · Calgary
-   Montgomery County, MD Montgomery County, MD Building Permits (permit): 33
-   -> 33 located events of 33 rows
-   history: 0 records seen for the first time today (894 remembered)
-######## done us-montgomery: 33 events
+   census geocoded 1 of 1 new addresses
+   -> 7951 located events of 7962 rows
+   licences: 1273
+   geocode cache: 914 of 925 addresses already known
+   Calgary: using dataset c2es-76ed 'Building Permits'
+   census geocoded 11 of 11 new addresses
+   located 912 of 925
+   history: 53 records seen for the first time today (3979 remembered)
+######## done us-seattle: 2316 events
 ######## start ca-edmonton · Edmonton
-   New Orleans New Orleans Building Permits (permit): 4045
-   -> 4045 located events of 4045 rows
-   history: 66 records seen for the first time today (9429 remembered)
-######## done us-nola: 4045 events
+   San Francisco SF Registered Business Locations (closure): 678
+   15 rows without coordinates: geocoding addresses
+   geocode cache: 15 of 15 addresses already known
+   -> 595 located events of 678 rows
+   history: 87 records seen for the first time today (10792 remembered)
+   Los Angeles LADBS Building Permits (permit): 15345
+   -> 15320 located events of 15345 rows
+######## done us-sf: 6449 events
 ######## start us-boston · Boston
 
 == Boston approved building permits (CKAN)
-   Chicago Chicago Food Inspections (inspection): 3149
-   16 rows without coordinates: geocoding addresses
-   geocode cache: 16 of 16 addresses already known
-   -> 3138 located events of 3149 rows
-   history: 202 records seen for the first time today (21462 remembered)
-   Calgary: using dataset c2es-76ed 'Building Permits'
-######## done us-chicago: 12577 events
+   Baton Rouge: using dataset 7fq7-8j7r 'EBR Building Permits'
+   Los Angeles LA Active Businesses (business): 3135
+   376 rows without coordinates: geocoding addresses
+   geocode cache: 374 of 376 addresses already known
+   rows: 9508
+   history: 173 records seen for the first time today (14959 remembered)
+######## done us-boston: 9358 events
 ######## start us-philly · Philadelphia
 
 == Philadelphia building permits (Carto)
-   Edmonton: using dataset 24uj-dj8v 'General Building Permits'
-   rows: 9438
-   history: 601 records seen for the first time today (14786 remembered)
-   rows: 10965
-######## done us-boston: 9288 events
+   Baton Rouge Baton Rouge Building Permits (permit): 1913
+   5 rows without coordinates: geocoding addresses
+   geocode cache: 5 of 5 addresses already known
+   -> 1833 located events of 1913 rows
+   history: 30 records seen for the first time today (3238 remembered)
+######## done us-baton-rouge: 1833 events
 ######## start us-dc · Washington, DC
 
 == Washington, DC (ArcGIS Hub opendata.dc.gov)
+   rows: 10982
 
 == Philadelphia new business licenses (Carto)
-   Norfolk, VA: using dataset fahm-yuh4 'Permits'
-   rows: 3930
-   history: 250 records seen for the first time today (23478 remembered)
-######## done us-philly: 14668 events
+   rows: 3900
+   history: 199 records seen for the first time today (23677 remembered)
+######## done us-philly: 14659 events
 ######## start us-detroit · Detroit
 
 == Detroit (ArcGIS Hub data.detroitmi.gov)
-   Edmonton Edmonton Building Permits (permit): 3653
-   -> 2360 located events of 3653 rows
-   history: 27 records seen for the first time today (4122 remembered)
-######## done ca-edmonton: 2360 events
+   using 'Building Permits' (1621 records since 2026-09-12) https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_building_permits/FeatureServer/0
+   Edmonton: using dataset 24uj-dj8v 'General Building Permits'
+   Chicago Chicago Business Licenses (business): 1701
+   200 rows without coordinates: geocoding addresses
+   geocode cache: 199 of 200 addresses already known
+   history: 21 records seen for the first time today (3425 remembered)
+######## done us-detroit: 1621 events
 ######## start us-baltimore · Baltimore
 
 == Baltimore (ArcGIS Hub data.baltimorecity.gov)
-   Norfolk, VA Norfolk, VA Building Permits (permit): 2852
-   187 rows without coordinates: geocoding addresses
-   geocode cache: 181 of 187 addresses already known
-   census geocoded 6 of 6 new addresses
-   -> 2832 located events of 2852 rows
-   history: 54 records seen for the first time today (4550 remembered)
-######## done us-norfolk: 2832 events
+   census geocoded 0 of 1 new addresses
+   census response sample: "0","2015 S FINLEY RD, Chicago, IL, ","No_Match" | 
+   -> 1511 located events of 1701 rows
+   using 'Building Permits in Last 30 Days' (3630 records since 2026-09-12) https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/4
+   Edmonton Edmonton Building Permits (permit): 3655
+   -> 2361 located events of 3655 rows
+   history: 44 records seen for the first time today (4166 remembered)
+######## done ca-edmonton: 2361 events
 ######## start us-minneapolis · Minneapolis
 
 == Minneapolis (ArcGIS Hub opendata.minneapolismn.gov)
-   using 'Building Permits' (1624 records since 2026-09-11) https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_building_permits/FeatureServer/0
-   using 'CCS_Permits' (9680 records since 2026-09-11) https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/CCS_Permits/FeatureServer/0
-   using 'Housing and Building Permits 2019-Present' (7285 records since 2026-09-11) https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/3
-   history: 546 records seen for the first time today (24133 remembered)
-######## done us-minneapolis: 9678 events
+   Chicago Chicago Food Inspections (inspection): 3140
+   16 rows without coordinates: geocoding addresses
+   geocode cache: 16 of 16 addresses already known
+   -> 3129 located events of 3140 rows
+   history: 189 records seen for the first time today (21651 remembered)
+######## done us-chicago: 12591 events
 ######## start us-raleigh · Raleigh
 
 == Raleigh (ArcGIS Hub data-ral.opendata.arcgis.com)
-   history: 108 records seen for the first time today (11597 remembered)
-######## done us-baltimore: 7285 events
+   Calgary Calgary Building Permits (permit): 5577
+   using 'CCS_Permits' (9683 records since 2026-09-12) https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/CCS_Permits/FeatureServer/0
+
+== DC new basic business licences
+   -> 5577 located events of 5577 rows
+
+== Calgary new business licences
+   licences: 785
+   history: 95 records seen for the first time today (10473 remembered)
+######## done ca-calgary: 6362 events
 ######## start us-charlotte · Charlotte
 
 == Charlotte (ArcGIS Hub data.charlottenc.gov)
@@ -140,15 +158,20 @@
 ######## start us-columbus · Columbus
 
 == Columbus (ArcGIS Hub opendata.columbus.gov)
-   using 'Building Permits' (11089 records since 2026-09-11) https://services1.arcgis.com/9yy6msODkIBzkUXU/arcgis/rest/services/Building_Permits/FeatureServer/0
-   history: 15 records seen for the first time today (3404 remembered)
-######## done us-detroit: 1624 events
+   3591 licences; 2002 after leaving out home rentals
+   geocode cache: 1965 of 2002 addresses already known
+   census geocoded 32 of 37 new addresses
+   located 1265
+   history: 27 records seen for the first time today (1863 remembered)
+######## done us-dc: 4895 events
 ######## start us-miami · Miami-Dade
 
 == Miami-Dade (ArcGIS Hub gis-mdc.opendata.arcgis.com)
-   using 'Derm Water Control Class 6 Permit' (44 records since 2026-09-11) https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/DERMWaterControlClass6Permit_gdb/FeatureServer/0
+   using 'Housing and Building Permits 2019-Present' (7295 records since 2026-09-12) https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/3
+   using 'Building Permits' (11149 records since 2026-09-12) https://services1.arcgis.com/9yy6msODkIBzkUXU/arcgis/rest/services/Building_Permits/FeatureServer/0
+   using 'Derm Water Control Class 6 Permit' (43 records since 2026-09-12) https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/DERMWaterControlClass6Permit_gdb/FeatureServer/0
    history: 0 records seen for the first time today (7200 remembered)
-######## done us-miami: 44 events
+######## done us-miami: 43 events
 ######## start us-houston · Houston
 
 == Houston (ArcGIS Hub cohgis-mycity.opendata.arcgis.com)
@@ -161,49 +184,45 @@
 ######## start us-atlanta · Atlanta
 
 == Atlanta (ArcGIS Hub dpcd-coaplangis.opendata.arcgis.com)
+   history: 118 records seen for the first time today (11715 remembered)
+######## done us-baltimore: 7295 events
+######## start us-vegas · Las Vegas
+
+== Las Vegas (ArcGIS Hub opendataportal-lasvegas.opendata.arcgis.com)
+   history: 1 records seen for the first time today (142 remembered)
+######## done us-columbus: 11149 events
+######## start us-tampa · Tampa
+
+== Tampa (ArcGIS Hub city-tampa.opendata.arcgis.com)
+   using 'Building Permits ' (17735 records since 2026-09-12) https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0
    [us-atlanta] FAILED permits: no usable permit layer; tried 
    [us-atlanta] could not reuse published data: https://dimoskalog.github.io/geora/data/us-atlanta/manifest.json -> HTTP 404: <!DOCTYPE html>
 <html>
   <head>
     <meta 
    [us-atlanta] no events; keeping it off the map
-######## start us-vegas · Las Vegas
-
-== Las Vegas (ArcGIS Hub opendataportal-lasvegas.opendata.arcgis.com)
-   using 'Building Permits ' (17945 records since 2026-09-11) https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0
-   using 'Permits Other Than Buildings' (5490 records since 2026-09-11) https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Permits_Other_Than_Buildings/FeatureServer/0
-   history: 2 records seen for the first time today (141 remembered)
-######## done us-columbus: 11089 events
-######## start us-tampa · Tampa
-
-== Tampa (ArcGIS Hub city-tampa.opendata.arcgis.com)
-   using 'Single Family Permits' (38 records since 2026-09-11) https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/32
-   history: 0 records seen for the first time today (99 remembered)
-######## done us-tampa: 38 events
 ######## start us-denver · Denver
 
 == Denver (ArcGIS Hub opendata-geospatialdenver.hub.arcgis.com)
-   [us-denver] FAILED permits: no usable permit layer; tried Demolition Permits: no date field | Commercial Construction Permits: no date field | Residential Construction Permits: no date field | Sewer Use and Drainage Permit Reviewer Areas: no date field
-   [us-denver] no events today; keeping the last published data (158 events, 2026-11-23 22:42 UTC)
+   using 'Single Family Permits' (35 records since 2026-09-12) https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/32
+   history: 0 records seen for the first time today (99 remembered)
+######## done us-tampa: 35 events
 ######## start us-sanantonio · San Antonio
 
 == San Antonio (CKAN data.sanantonio.gov)
-   history: 95 records seen for the first time today (15404 remembered)
-######## done us-raleigh: 5490 events
+   history: 112 records seen for the first time today (24245 remembered)
+######## done us-minneapolis: 9681 events
 ######## start us-pittsburgh · Pittsburgh
 
 == Pittsburgh (CKAN data.wprdc.org)
-   using 'PLI Permits / PLI Permits' (2444 records)
-   history: 23 records seen for the first time today (4004 remembered)
-######## done us-pittsburgh: 2444 events
+   [us-denver] FAILED permits: no usable permit layer; tried Demolition Permits: no date field | Commercial Construction Permits: no date field | Residential Construction Permits: no date field | Sewer Use and Drainage Permit Reviewer Areas: no date field
+   [us-denver] no events today; keeping the last published data (158 events, 2026-11-23 22:42 UTC)
 ######## start us-phoenix · Phoenix
 
 == Phoenix (CKAN www.phoenixopendata.com)
-   using 'Building Permits / APPLICATIONS SUBMITTED' (16194 records)
-   15243 rows without coordinates: geocoding
-   geocode cache: 15243 of 15243 addresses already known
-   history: 0 records seen for the first time today (15444 remembered)
-######## done us-sanantonio: 9719 events
+   using 'PLI Permits / PLI Permits' (2437 records)
+   history: 28 records seen for the first time today (4032 remembered)
+######## done us-pittsburgh: 2437 events
 ######## start us-sanjose · San Jose
 
 == San Jose (CKAN data.sanjoseca.gov)
@@ -216,334 +235,317 @@
 ######## start us-tx · Texas
 
 == Texas new sales-tax permits (new outlets, statewide)
-   permits: 13604
-   geocode cache: 13604 of 13604 addresses already known
-   sales-tax permits: 12082 located of 13604
+   using 'Building Permits / APPLICATIONS SUBMITTED' (15945 records)
+   15023 rows without coordinates: geocoding
+   geocode cache: 15023 of 15023 addresses already known
+   history: 0 records seen for the first time today (15444 remembered)
+######## done us-sanantonio: 9565 events
+######## start us-ny · New York State
 
-== Texas liquor licences (TABC): pending applications and new licences
-   using 'Active Building Permits / Active Building Permits' (10564 records)
-   0 events from 10564 rows. roles={'type': None, 'desc': 'WORKDESCRIPTION', 'cost': None, 'addr': None, 'rid': None} date=2026-09-09 coords=None,None sample={'_id': 539, '_full_text': "'-123611':25 '-3149':10 '0':49 '00':44,45 '1':27,47 '1060':2 '12':43 '2':28 '2026':24 '2192132':50 '4574':48 '59526003':11 '9/9/2026':42 '95132':9 'active':1 'additions/alterations':38 'am':46 'anna':18 'b':40 'b-complete':39 'b100':32 'ca':8 'california':13,22 'complete':41 'coyne':16 'detached':30 'dwellings':31 'family':29,37 'foundation':33 'groundworks':12,21 'jose
+== New York State new corporations and LLCs (statewide)
+   using 'Active Building Permits / Active Building Permits' (10516 records)
+   0 events from 10516 rows. roles={'type': None, 'desc': 'WORKDESCRIPTION', 'cost': None, 'addr': None, 'rid': None} date=2026-09-09 coords=None,None sample={'_id': 1375, '_full_text': "'-119887':21 '-1511':10 '00':49,50 '1':23,52 '1191':2 '12':48 '2':24 '2026':20 '2188408':55 '45122037':11 '606698':53 '680':54 '9/9/2026':47 '95118':9 'active':1 'additions/alterations':34 'am':51 'andrew':12 'b':36 'b-complete':35 'bepm100':28 'ca':8 'california':18 'carrie':3 'complete':37,40,43,46 'demo/rebuild':30 'detached':26 'dwellings':27 'e':39 'e-complete':38
    [us-sanjose] could not reuse published data: https://dimoskalog.github.io/geora/data/us-sanjose/manifest.json -> HTTP 404: <!DOCTYPE html>
 <html>
   <head>
     <meta 
    [us-sanjose] no events; keeping it off the map
-######## start us-ny · New York State
+######## start us-co · Colorado
 
-== New York State new corporations and LLCs (statewide)
-   permits: 44168
-   0 events from 17945 rows. roles={'type': 'WORKTYPE', 'desc': None, 'cost': None, 'addr': None, 'rid': None} date=2026-12-04 coords=None,None sample={'APNO': 'C26-03463', 'APBLDGKEY': 1585920, 'APTYPE': 'Com', 'WORKTYPE': 'Electrical', 'APPLICANT': 'Western States Contracting Inc', 'APL_ADDRESS': '2810 N NELLIS Blvd Las Vegas', 'BLDGAPPLSTATUS': 'Issued', 'ISSDTTM': 1796342400000, 'DECLVLTN': 50400, 'CALCVLTN': 0, 'STNO': 1060, 'PREDIR': None, 'STNAME': 'SANDSTONE RISE', 'SUFFIX': 'DR', 'POSTDIR': None, 'STSUB': None, 'SUBDIVCODEADR': 168071, 
+== Colorado new business registrations (statewide)
+   entities: 14329
+   geocode cache: 12305 of 12712 addresses already known
+   permits: 12607
+   geocode cache: 12607 of 12607 addresses already known
+   sales-tax permits: 11190 located of 12607
+
+== Texas liquor licences (TABC): pending applications and new licences
+   permits: 44213
+   pending: 700
+
+== NYC restaurant inspections
+   issued: 2374
+   geocode cache: 674 of 700 addresses already known
+   new entities: 19608
+   sample: {'dos_process_address_1': '9 SEASIDE AVENUE', 'dos_process_city': 'HAMPTON BAYS', 'dos_process_state': 'NY', 'registered_agent_address_1': '41-39 54TH ST', 'registered_agent_address_2': 'STE# 3', 'registered_agent_city': 'WOODSIDE', 'registered_agent_state': 'NEW YORK'}
+   geocode cache: 18308 of 19010 addresses already known
+   inspection rows: 25102
+   new restaurant rows: 4151
+
+== NYC ACRIS deeds and mortgages (published with a 2-3 month delay)
+   using 'Permits Other Than Buildings' (5512 records since 2026-09-12) https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Permits_Other_Than_Buildings/FeatureServer/0
+   history: 82 records seen for the first time today (15486 remembered)
+######## done us-raleigh: 5512 events
+######## start fr · France
+
+== France BODACC (sales of businesses, insolvencies, creations, removals)
+   documents: 30000
+   Ventes et cessions: 5327 notices
+   0 events from 17735 rows. roles={'type': 'WORKTYPE', 'desc': None, 'cost': None, 'addr': None, 'rid': None} date=2026-12-04 coords=None,None sample={'APNO': 'C26-03463', 'APBLDGKEY': 1585920, 'APTYPE': 'Com', 'WORKTYPE': 'Electrical', 'APPLICANT': 'Western States Contracting Inc', 'APL_ADDRESS': '2810 N NELLIS Blvd Las Vegas', 'BLDGAPPLSTATUS': 'Issued', 'ISSDTTM': 1796342400000, 'DECLVLTN': 50400, 'CALCVLTN': 0, 'STNO': 1060, 'PREDIR': None, 'STNAME': 'SANDSTONE RISE', 'SUFFIX': 'DR', 'POSTDIR': None, 'STSUB': None, 'SUBDIVCODEADR': 168071, 
    [us-vegas] could not reuse published data: https://dimoskalog.github.io/geora/data/us-vegas/manifest.json -> HTTP 404: <!DOCTYPE html>
 <html>
   <head>
     <meta ht
    [us-vegas] no events; keeping it off the map
-######## start us-co · Colorado
-
-== Colorado new business registrations (statewide)
-
-== NYC restaurant inspections
-   new entities: 19596
-   sample: {'dos_process_address_1': '108 Fieldway Ave', 'dos_process_city': 'Staten Island', 'dos_process_state': 'NY'}
-   geocode cache: 18189 of 19001 addresses already known
-   pending: 671
-   entities: 14339
-   geocode cache: 12241 of 12703 addresses already known
-   issued: 2416
-   geocode cache: 654 of 671 addresses already known
-   using 'Building Permits in Last 30 Days' (3669 records since 2026-09-11) https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/4
-   inspection rows: 25068
-   new restaurant rows: 4158
-
-== NYC ACRIS deeds and mortgages (published with a 2-3 month delay)
-   census geocoded 414 of 462 new addresses
-   registrations: 11734 located of 12703
-   history: 535 records seen for the first time today (33263 remembered)
-######## done us-co: 11726 events
-######## start fr · France
-
-== France BODACC (sales of businesses, insolvencies, creations, removals)
-   census geocoded 12 of 17 new addresses
-   pending: 556 located of 671
-   geocode cache: 2415 of 2416 addresses already known
-   census geocoded 736 of 812 new addresses
-   new entities: 17750 located of 19001
-   documents: 30000
-   history: 995 records seen for the first time today (51771 remembered)
-   Ventes et cessions: 5520 notices
-######## done us-ny: 17746 events
 ######## start gb-london · London
 
 == UK FSA food hygiene: London
-   census geocoded 1 of 1 new addresses
-   issued: 1959 located of 2416
-   history: 43 records seen for the first time today (46384 remembered)
-######## done us-tx: 14498 events
-######## start gb-se · South East England
-
-== UK FSA food hygiene: South East
    Procédures collectives: 15000 notices
    Créations: 25000 notices
    Radiations: 10000 notices
+   census geocoded 1 of 2 new addresses
+   -> 812 located events of 3135 rows
 
-== DC new basic business licences
-   3608 licences; 2008 after leaving out home rentals
-   geocode cache: 1982 of 2008 addresses already known
-   census geocoded 25 of 26 new addresses
-   located 1259
-   history: 17 records seen for the first time today (1836 remembered)
-######## done us-dc: 4928 events
+== Los Angeles new business locations
+   census geocoded 18 of 26 new addresses
+   pending: 585 located of 700
+   geocode cache: 2373 of 2374 addresses already known
+   locations: 3131
+   history: 1 records seen for the first time today (28364 remembered)
+   London: 33 authorities, 9715 events (3921 new businesses awaiting inspection)
+
+== Companies House: companies incorporated in the last 30 days
+######## done us-la: 16859 events
+######## start gb-se · South East England
+
+== UK FSA food hygiene: South East
+   geocoded 4843 of 5000
+   census geocoded 630 of 702 new addresses
+   census geocoded 0 of 1 new addresses
+   census response sample: "1","N- 122, KM. 297,, Castrillo De Duero, TX, 47318","No_Match" | 
+   issued: 1924 located of 2374
+   new entities: 17733 located of 19010
+   history: 893 records seen for the first time today (52664 remembered)
+   history: 39 records seen for the first time today (46423 remembered)
+######## done us-tx: 13600 events
 ######## start gb-east · East of England
 
 == UK FSA food hygiene: East Counties
-   geocoded 4844 of 5000
-   geocoded 9695 of 10000
-   London: 33 authorities, 9729 events (3933 new businesses awaiting inspection)
+######## done us-ny: 17730 events
+######## start gb-em · East Midlands
 
-== Companies House: companies incorporated in the last 30 days
-   geocoded 14493 of 15000
-   South East: 64 authorities, 7155 events (2082 new businesses awaiting inspection)
-   geocoded 19349 of 20000
-   East Counties: 45 authorities, 5155 events (1542 new businesses awaiting inspection)
-   geocoded 24267 of 25000
-   geocoded 29217 of 30000
-   geocoded 34152 of 35000
-   incorporated: 57084
-   with a postcode, after leaving out shared formation-agent addresses: 42028
-   geocoded 39100 of 40000
-   geocoded 44048 of 45000
-   geocoded 48919 of 50000
-   San Francisco SF Building Permits (permit): 3833
-   1 rows without coordinates: geocoding addresses
-   geocode cache: 1 of 1 addresses already known
-   -> 3833 located events of 3833 rows
-   geocoded 53745 of 55000
-   geocoded 53925 of 55198
+== UK FSA food hygiene: East Midlands
+   geocoded 9703 of 10000
+   geocoded 14511 of 15000
+   geocoded 19360 of 20000
+   incorporated: 57274
+   with a postcode, after leaving out shared formation-agent addresses: 42141
+   census geocoder failed: https://geocoding.geo.census.gov/geocoder/locations/addressbatch -> HTTP 502: <p> While attempting to geocode your batch input, the Census Geocoder while workin
+   East Midlands: 35 authorities, 3966 events (1565 new businesses awaiting inspection)
+   geocoded 24283 of 25000
+   South East: 64 authorities, 7100 events (2077 new businesses awaiting inspection)
+   East Counties: 45 authorities, 5138 events (1534 new businesses awaiting inspection)
+   geocoded 29227 of 30000
+   geocoded 34175 of 35000
+   geocoded 39118 of 40000
+   geocoded 44063 of 45000
+   geocoded 48915 of 50000
+   geocoded 53758 of 54955
 
 == France Alim'confiance (food safety inspections)
-   San Francisco SF Registered Business Locations (business): 2790
-   71 rows without coordinates: geocoding addresses
-   geocode cache: 69 of 71 addresses already known
-   census geocoded 2 of 2 new addresses
-   -> 2036 located events of 2790 rows
-   inspections: 9387
+   inspections: 9768
 
 == SIRENE skipped (no INSEE_KEY secret)
 
 == France Sitadel building permits (homes, commercial space, demolitions)
-   Calgary Calgary Building Permits (permit): 5561
-   -> 5561 located events of 5561 rows
-
-== Calgary new business licences
-   San Francisco SF Registered Business Locations (closure): 676
-   14 rows without coordinates: geocoding addresses
-   geocode cache: 13 of 14 addresses already known
-   census geocoded 0 of 1 new addresses
-   census response sample: "0","Po Box 460400, San Francisco, CA, ","No_Match" | 
-   -> 593 located events of 676 rows
-   history: 128 records seen for the first time today (10705 remembered)
-   licences: 784
-   history: 89 records seen for the first time today (10378 remembered)
-######## done us-sf: 6462 events
-######## start gb-em · East Midlands
-
-== UK FSA food hygiene: East Midlands
-######## done ca-calgary: 6345 events
+   logements: 29586 rows (data up to 2026-10-31)
+   Austin Austin Issued Construction Permits (permit): 14170
+   5507 rows without coordinates: geocoding addresses
+   geocode cache: 5452 of 5507 addresses already known
+   census geocoded 33 of 55 new addresses
+   -> 11766 located events of 14170 rows
+   history: 358 records seen for the first time today (19478 remembered)
+######## done us-austin: 11766 events
 ######## start gb-wm · West Midlands
 
 == UK FSA food hygiene: West Midlands
-   logements: 29837 rows (data up to 2026-10-31)
-   locaux: 16106 rows (data up to 2026-10-31)
-   demolir: 5730 rows (data up to 2026-10-31)
-   permits kept: 15927
-   West Midlands: 30 authorities, 6334 events (3299 new businesses awaiting inspection)
-   East Midlands: 35 authorities, 3967 events (1581 new businesses awaiting inspection)
-   geocoded 4822 of 5000
-   geocoded 9480 of 10000
-   geocoded 14371 of 15000
-   by region: East Midlands 2522, East of England 3761, London 10306, North East 1207, North West 5138, Northern Ireland 645, Scotland 2467, South East 5243, South West 2367, Wales 1186, West Midlands 4121, Yorkshire and The Humber 2908
-   history: 199 records seen for the first time today (14049 remembered)
-   history: 309 records seen for the first time today (19713 remembered)
-   history: 275 records seen for the first time today (22244 remembered)
-   history: 448 records seen for the first time today (27764 remembered)
-   history: 728 records seen for the first time today (46915 remembered)
-   geocoded 14487 of 15118
-   located 14487
-######## done gb-em: 6489 events
+   locaux: 15978 rows (data up to 2026-10-31)
+   census geocoded 371 of 407 new addresses
+   registrations: 11735 located of 12712
+   history: 473 records seen for the first time today (33736 remembered)
+######## done us-co: 11727 events
 ######## start gb-nw · North West England
 
 == UK FSA food hygiene: North West
-######## done gb-east: 8916 events
+   demolir: 5697 rows (data up to 2026-10-31)
+   permits kept: 15807
+   geocoded 4821 of 5000
+   West Midlands: 30 authorities, 6340 events (3299 new businesses awaiting inspection)
+   by region: East Midlands 2540, East of England 3750, London 10323, North East 1209, North West 5142, Northern Ireland 639, Scotland 2494, South East 5267, South West 2354, Wales 1189, West Midlands 4129, Yorkshire and The Humber 2950
+   history: 207 records seen for the first time today (14256 remembered)
+   history: 257 records seen for the first time today (19970 remembered)
+   history: 293 records seen for the first time today (22537 remembered)
+   history: 362 records seen for the first time today (28126 remembered)
+   history: 663 records seen for the first time today (47578 remembered)
+######## done gb-em: 6506 events
 ######## start gb-ne · North East England
 
 == UK FSA food hygiene: North East
-######## done gb-wm: 10455 events
+######## done gb-east: 8888 events
 ######## start gb-yh · Yorkshire
 
 == UK FSA food hygiene: Yorkshire and Humberside
-######## done gb-se: 12398 events
+######## done gb-wm: 10469 events
 ######## start gb-sw · South West England
 
 == UK FSA food hygiene: South West
-######## done gb-london: 20035 events
+######## done gb-se: 12367 events
 ######## start gb-wales · Wales
 
 == UK FSA food hygiene: Wales
-   history: 2569 records seen for the first time today (284227 remembered)
-######## done fr: 75265 events
+######## done gb-london: 20038 events
 ######## start gb-scotland · Scotland
 
 == UK FSA food hygiene: Scotland
-   North East: 13 authorities, 2362 events (696 new businesses awaiting inspection)
-   history: 157 records seen for the first time today (7623 remembered)
-######## done gb-ne: 3569 events
+   North West: 35 authorities, 8345 events (3571 new businesses awaiting inspection)
+   history: 389 records seen for the first time today (28543 remembered)
+######## done gb-nw: 13487 events
 ######## start gb-ni · Northern Ireland
 
 == UK FSA food hygiene: Northern Ireland
-   Wales: 22 authorities, 3265 events (1360 new businesses awaiting inspection)
-   history: 91 records seen for the first time today (8815 remembered)
-######## done gb-wales: 4451 events
+   geocoded 9477 of 10000
+   geocoded 14370 of 15000
+   geocoded 14375 of 15005
+   located 14375
+   history: 5206 records seen for the first time today (289433 remembered)
+######## done fr: 75417 events
 ######## start no · Norway
 
 == Norway: new business locations (Enhetsregisteret sub-units)
-   Northern Ireland: 11 authorities, 1548 events (251 new businesses awaiting inspection)
-   history: 174 records seen for the first time today (4364 remembered)
-######## done gb-ni: 2193 events
+   Northern Ireland: 11 authorities, 1572 events (253 new businesses awaiting inspection)
+   history: 69 records seen for the first time today (4433 remembered)
+######## done gb-ni: 2211 events
 ######## start dk · Denmark
 
 == Denmark smiley food controls
-   Yorkshire and Humberside: 16 authorities, 5603 events (2720 new businesses awaiting inspection)
-   history: 251 records seen for the first time today (17037 remembered)
-######## done gb-yh: 8511 events
+   North East: 13 authorities, 2377 events (688 new businesses awaiting inspection)
+   history: 112 records seen for the first time today (7735 remembered)
+######## done gb-ne: 3586 events
 ######## start fi · Finland
 
 == Finland: companies registered in the last 30 days (PRH)
-   South West: 27 authorities, 4726 events (1418 new businesses awaiting inspection)
-   history: 287 records seen for the first time today (14809 remembered)
-######## done gb-sw: 7093 events
+   totalResults: 2313, page size 100
+   Yorkshire and Humberside: 16 authorities, 5591 events (2718 new businesses awaiting inspection)
+   history: 220 records seen for the first time today (17257 remembered)
+######## done gb-yh: 8541 events
 ######## start ee · Estonia
 
 == Estonia: companies first entered in the last 30 days (e-Business Register)
-   totalResults: 2354, page size 100
-   North West: 35 authorities, 8342 events (3569 new businesses awaiting inspection)
-   rows: 382533; columns: ['nimi', 'ariregistri_kood', 'ettevotja_oiguslik_vorm', 'ettevotja_oigusliku_vormi_alaliik', 'kmkr_nr', 'ettevotja_staatus', 'ettevotja_staatus_tekstina', 'ettevotja_esmakande_kpv', 'ettevotja_aadress', 'asukoht_ettevotja_aadressis', 'asukoha_ehak_kood', 'asukoha_ehak_tekstina', 'indeks_ettevotja_aadressis', 'ads_adr_id', 'ads_ads_oid', 'ads_normaliseeritud_taisaadress', 'teabesysteemi_link']
-   new: 2101; after leaving out shared virtual-office addresses: 1695
-   history: 621 records seen for the first time today (28154 remembered)
-######## done gb-nw: 13480 events
+   https://pub.fvst.dk/publikationer/Smileydata.xml: 59885682 bytes
+   58857 businesses, 10618 controls in the last 90 days (date sample: '09/28/2021')
+   GeoNames postcode centres: 1159
+   located 10618
+   history: 222 records seen for the first time today (19020 remembered)
+######## done dk: 10618 events
 ######## start ca-vancouver · Vancouver
 
 == Vancouver issued building permits
-   Scotland: 32 authorities, 9752 events (6789 new businesses awaiting inspection)
-   history: 230 records seen for the first time today (19952 remembered)
-######## done gb-scotland: 12219 events
+   new sub-units: 8787
+   rows: 382570; columns: ['nimi', 'ariregistri_kood', 'ettevotja_oiguslik_vorm', 'ettevotja_oigusliku_vormi_alaliik', 'kmkr_nr', 'ettevotja_staatus', 'ettevotja_staatus_tekstina', 'ettevotja_esmakande_kpv', 'ettevotja_aadress', 'asukoht_ettevotja_aadressis', 'asukoha_ehak_kood', 'asukoha_ehak_tekstina', 'indeks_ettevotja_aadressis', 'ads_adr_id', 'ads_ads_oid', 'ads_normaliseeritud_taisaadress', 'teabesysteemi_link']
+   Wales: 22 authorities, 3261 events (1360 new businesses awaiting inspection)
+   new: 2111; after leaving out shared virtual-office addresses: 1695
+   history: 108 records seen for the first time today (8923 remembered)
+######## done gb-wales: 4450 events
 ######## start ca-winnipeg · Winnipeg
 
 == Winnipeg building permits
-   https://pub.fvst.dk/publikationer/Smileydata.xml: 59882989 bytes
-   permits: 2242
-   history: 0 records seen for the first time today (3851 remembered)
-   58862 businesses, 10539 controls in the last 90 days (date sample: '11/27/2023')
-######## done ca-winnipeg: 2236 events
+   932 permits
+   history: 14 records seen for the first time today (1531 remembered)
+   permits: 2212
+######## done ca-vancouver: 927 events
 ######## start sg · Singapore
 
 == Singapore newly registered entities (ACRA)
-   GeoNames postcode centres: 1159
-   located 10539
-   history: 210 records seen for the first time today (18798 remembered)
-######## done dk: 10539 events
+   history: 0 records seen for the first time today (3851 remembered)
+######## done ca-winnipeg: 2206 events
 ######## start ch · Switzerland
 
 == Switzerland SHAB commercial register: new entries and deletions
-   935 permits
-   history: 15 records seen for the first time today (1517 remembered)
-######## done ca-vancouver: 930 events
+   Scotland: 32 authorities, 9759 events (6779 new businesses awaiting inspection)
+   history: 201 records seen for the first time today (20153 remembered)
+######## done gb-scotland: 12253 events
 ######## start ie · Ireland
 
 == Ireland national planning applications
    fields: OBJECTID, PlanningAuthority, ApplicationNumber, DevelopmentDescription, DevelopmentAddress, DevelopmentPostcode, ITMEasting, ITMNorthing, ApplicationStatus, ApplicationType, ApplicantForename, ApplicantSurname, ApplicantAddress, Decision, LandUseCode, AreaofSite, NumResidentialUnits, OneOffHouse, FloorArea, ReceivedDate, WithdrawnDate, DecisionDate, DecisionDueDate, GrantDate, ExpiryDate, AppealRefNumber, AppealStatus, AppealDecision, AppealDecisionDate, AppealSubmittedDate, FIRequestDate, FIRecDate, LinkAppDetails, OneOffKPI, ETL_DATE, SiteId, ORIG_FID
-   7543 applications
-   history: 0 records seen for the first time today (12651 remembered)
-######## done ie: 7543 events
+   South West: 27 authorities, 4678 events (1415 new businesses awaiting inspection)
+   history: 132 records seen for the first time today (14941 remembered)
+######## done gb-sw: 7032 events
 ######## start ca-montreal · Montréal
 
 == Montreal building permits
-   new: 252; after leaving out shared corporate-secretary addresses: 206
-   new sub-units: 8778
-   located 0
-   [sg] no events today; keeping the last published data (2149 events, 2026-11-24 21:26 UTC)
+   7404 applications
+   history: 0 records seen for the first time today (12651 remembered)
+######## done ie: 7404 events
 ######## start es-madrid · Madrid
 
 == Madrid urban planning licences granted
-   sql not available (https://donnees.montreal.ca/api/3/action/datastore_search_sql?sql=SELECT+%2A+FROM+%225232a72d-235a-4); paging newest first
-   4867 permits
-   history: 0 records seen for the first time today (8188 remembered)
-######## done ca-montreal: 4863 events
+   new: 8; after leaving out shared corporate-secretary addresses: 8
+   located 0
+   [sg] no events today; keeping the last published data (2149 events, 2026-11-24 21:26 UTC)
 ######## start us-ct · Connecticut
 
 == Connecticut business registry: new registrations
-   address points: 214331; columns: ['COD_VIA', 'VIA_CLASE', 'VIA_PAR', 'VIA_NOMBRE', 'VIA_NOMBRE_ACENTOS', 'CLASE_APP', 'NUMERO', 'CALIFICADOR', 'TIPO_NDP', 'COD_NDP', 'DISTRITO', 'BARRIO', 'COD_POSTAL', 'UTMX_ED', 'UTMY_ED', 'UTMX_ETRS', 'UTMY_ETRS', 'LATITUD', 'LONGITUD', 'ANGULO_ROTULACION']
-   sample address point: ['31076880', '448983,15', '4476500,95', "40°26'15.32'' N", "3°36'5.49'' W"]
-   registrations: 3772
-   3424 with a street address (shared registered-agent addresses left out)
-   geocode cache: 3271 of 3424 addresses already known
-   licences in the last 180 days: 1709, located 1656 (latest 2026-11-30)
-   history: 308 records seen for the first time today (2221 remembered)
-######## done es-madrid: 1656 events
+   registrations: 3737
+   3387 with a street address (shared registered-agent addresses left out)
+   geocode cache: 3250 of 3387 addresses already known
+   census geocoded 132 of 137 new addresses
+   located 3297
+   history: 149 records seen for the first time today (9974 remembered)
+######## done us-ct: 3297 events
 ######## start lv · Latvia
 
 == Latvia Register of Enterprises: new registrations
-   postcode layer postialue:pno_2026: 3018 areas
-   postcode properties: id, objectid, posti_alue, vuosi, nimi, namn, kunta, kuntanro, pinta_ala
-   companies: 2354; postcode areas: 3018
-   located 2323
-   history: 91 records seen for the first time today (6033 remembered)
-######## done fi: 2323 events
+   sql not available (https://donnees.montreal.ca/api/3/action/datastore_search_sql?sql=SELECT+%2A+FROM+%225232a72d-235a-4); paging newest first
+   address points: 214331; columns: ['COD_VIA', 'VIA_CLASE', 'VIA_PAR', 'VIA_NOMBRE', 'VIA_NOMBRE_ACENTOS', 'CLASE_APP', 'NUMERO', 'CALIFICADOR', 'TIPO_NDP', 'COD_NDP', 'DISTRITO', 'BARRIO', 'COD_POSTAL', 'UTMX_ED', 'UTMY_ED', 'UTMX_ETRS', 'UTMY_ETRS', 'LATITUD', 'LONGITUD', 'ANGULO_ROTULACION']
+   sample address point: ['31076880', '448983,15', '4476500,95', "40°26'15.32'' N", "3°36'5.49'' W"]
+   licences in the last 180 days: 1709, located 1656 (latest 2026-11-30)
+   history: 0 records seen for the first time today (2221 remembered)
+######## done es-madrid: 1656 events
 ######## start au-melbourne · Melbourne
 
 == Melbourne development activity monitor
-   census geocoded 149 of 153 new addresses
-   located 3331
-   history: 163 records seen for the first time today (9825 remembered)
-######## done us-ct: 3331 events
+   326 projects
+   history: 10 records seen for the first time today (343 remembered)
+######## done au-melbourne: 326 events
 ######## start nl · Netherlands
 
 == Netherlands: buildings under construction (BAG)
-   319 projects
-   history: 0 records seen for the first time today (333 remembered)
-######## done au-melbourne: 319 events
-   register rows: 491178; columns: ['regcode', 'sepa', 'name', 'name_before_quotes', 'name_in_quotes', 'name_after_quotes', 'without_quotes', 'regtype', 'regtype_text', 'type', 'type_text', 'registered', 'terminated', 'closed', 'address', 'index', 'addressid', 'region', 'city', 'atvk', 'reregistration_term']
-   new: 949 (shared addresses left out)
-   publications: 5293 new, 3304 deletions
-   Baton Rouge: using dataset 7fq7-8j7r 'EBR Building Permits'
-   Baton Rouge Baton Rouge Building Permits (permit): 1930
-   6 rows without coordinates: geocoding addresses
-   geocode cache: 6 of 6 addresses already known
-   -> 1850 located events of 1930 rows
-   history: 28 records seen for the first time today (3208 remembered)
-######## done us-baton-rouge: 1850 events
-   building addresses: 611608; columns: ['KODS', 'TIPS_CD', 'STATUSS', 'APSTIPR', 'APST_PAK', 'VKUR_CD', 'VKUR_TIPS', 'NOSAUKUMS', 'SORT_NOS', 'ATRIB', 'PNOD_CD', 'DAT_SAK', 'DAT_MOD', 'DAT_BEIG', 'FOR_BUILD', 'PLAN_ADR', 'STD', 'KOORD_X', 'KOORD_Y', 'DD_N', 'DD_E']
-   located 398
-   history: 18 records seen for the first time today (1147 remembered)
-######## done lv: 398 events
+   register rows: 491245; columns: ['regcode', 'sepa', 'name', 'name_before_quotes', 'name_in_quotes', 'name_after_quotes', 'without_quotes', 'regtype', 'regtype_text', 'type', 'type_text', 'registered', 'terminated', 'closed', 'address', 'index', 'addressid', 'region', 'city', 'atvk', 'reregistration_term']
+   new: 979 (shared addresses left out)
+   5061 permits
+   history: 272 records seen for the first time today (8460 remembered)
+######## done ca-montreal: 5057 events
+   postcode layer postialue:pno_2026: 3018 areas
+   postcode properties: id, objectid, posti_alue, vuosi, nimi, namn, kunta, kuntanro, pinta_ala
+   companies: 2313; postcode areas: 3018
+   located 2282
+   history: 63 records seen for the first time today (6096 remembered)
+######## done fi: 2282 events
+   building addresses: 611625; columns: ['KODS', 'TIPS_CD', 'STATUSS', 'APSTIPR', 'APST_PAK', 'VKUR_CD', 'VKUR_TIPS', 'NOSAUKUMS', 'SORT_NOS', 'ATRIB', 'PNOD_CD', 'DAT_SAK', 'DAT_MOD', 'DAT_BEIG', 'FOR_BUILD', 'PLAN_ADR', 'STD', 'KOORD_X', 'KOORD_Y', 'DD_N', 'DD_E']
+   located 415
+   history: 28 records seen for the first time today (1175 remembered)
+######## done lv: 415 events
+   publications: 5322 new, 3286 deletions
    located 1695
-   history: 76 records seen for the first time today (5125 remembered)
+   history: 81 records seen for the first time today (5206 remembered)
 ######## done ee: 1695 events
-   documents 30000, lots 23754, located 16862 + condo blocks 1919
+   [us-nyc] FAILED property_records: https://data.cityofnewyork.us/resource/8h5j-fqxa.json?%24where=document_id+in+%28%272026101900526002%27%2C%272026101700064001%27%2C%272026102000194001%27%2C%272026101900623001%27%2C%272026101900478001 -> HTTP 503: {"message":"Service unavailable","errorCode":"service-unavailable","data":{}}
 
 == NYC new premises licences (DCWP)
-   licences: 1701
-   history: 9369 records seen for the first time today (128334 remembered)
-######## done us-nyc: 88912 events
-   exact addresses: 1372; postcode fallback for 2185 postcodes
-   49311 buildings under construction
-   history: 342 records seen for the first time today (57199 remembered)
-######## done nl: 49311 events
-   located 8489 of 8597
-   history: 800 records seen for the first time today (20277 remembered)
-######## done ch: 8489 events
-   located 3325 of 8161
-   history: 359 records seen for the first time today (20493 remembered)
-######## done no: 3325 events
-   US geocode cache: 152505 addresses saved
+   49313 buildings under construction
+   history: 246 records seen for the first time today (57445 remembered)
+######## done nl: 49313 events
+   licences: 1689
+   history: 708 records seen for the first time today (129042 remembered)
+######## done us-nyc: 56451 events
+   exact addresses: 1011; postcode fallback for 2231 postcodes
+   located 8503 of 8608
+   history: 330 records seen for the first time today (20607 remembered)
+######## done ch: 8503 events
+   located 2646 of 8190
+   history: 279 records seen for the first time today (20772 remembered)
+######## done no: 2646 events
+   US geocode cache: 153586 addresses saved
 
-Done in 27.9 min: us-nyc 88912, us-sf 6462, us-chicago 12577, us-seattle 2287, us-austin 11612, us-la 17123, us-nola 4045, us-cincinnati 2288, us-montgomery 33, us-baton-rouge 1850, us-norfolk 2832, ca-calgary 6345, ca-edmonton 2360, us-boston 9288, us-philly 14668, us-dc 4928, us-detroit 1624, us-baltimore 7285, us-minneapolis 9678, us-raleigh 5490, us-columbus 11089, us-miami 44, us-tampa 38, us-denver 158, us-sanantonio 9719, us-pittsburgh 2444, us-tx 14498, us-ny 17746, us-co 11726, fr 75265, gb-london 20035, gb-se 12398, gb-east 8916, gb-em 6489, gb-wm 10455, gb-nw 13480, gb-ne 3569, gb-yh 8511, gb-sw 7093, gb-wales 4451, gb-scotland 12219, gb-ni 2193, no 3325, dk 10539, fi 2323, ee 1695, ca-vancouver 930, ca-winnipeg 2236, sg 2149, ch 8489, ie 7543, ca-montreal 4863, es-madrid 1656, us-ct 3331, lv 398, au-melbourne 319, nl 49311
+Done in 28.2 min: us-nyc 56451, us-sf 6449, us-chicago 12591, us-seattle 2316, us-austin 11766, us-la 16859, us-nola 2256, us-cincinnati 2254, us-montgomery 115, us-baton-rouge 1833, us-norfolk 2796, ca-calgary 6362, ca-edmonton 2361, us-boston 9358, us-philly 14659, us-dc 4895, us-detroit 1621, us-baltimore 7295, us-minneapolis 9681, us-raleigh 5512, us-columbus 11149, us-miami 43, us-tampa 35, us-denver 158, us-sanantonio 9565, us-pittsburgh 2437, us-tx 13600, us-ny 17730, us-co 11727, fr 75417, gb-london 20038, gb-se 12367, gb-east 8888, gb-em 6506, gb-wm 10469, gb-nw 13487, gb-ne 3586, gb-yh 8541, gb-sw 7032, gb-wales 4450, gb-scotland 12253, gb-ni 2211, no 2646, dk 10618, fi 2282, ee 1695, ca-vancouver 927, ca-winnipeg 2206, sg 2149, ch 8503, ie 7404, ca-montreal 5057, es-madrid 1656, us-ct 3297, lv 415, au-melbourne 326, nl 49313

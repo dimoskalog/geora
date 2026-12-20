@@ -1,33 +1,37 @@
 {
- "started": "2026-12-19 15:56 UTC",
+ "started": "2026-12-20 16:11 UTC",
  "regions": {
-  "us-nola": {
-   "name": "New Orleans",
-   "events": 4041,
-   "parts": {
-    "New Orleans Building Permits (permit)": {
-     "events": 4041,
-     "seconds": 2
-    }
-   }
-  },
   "us-cincinnati": {
    "name": "Cincinnati",
-   "events": 2350,
+   "events": 2402,
    "parts": {
     "Cincinnati Building Permits (permit)": {
-     "events": 2350,
+     "events": 2402,
      "seconds": 2
     }
    }
   },
-  "us-montgomery": {
-   "name": "Montgomery County, MD",
-   "events": 31,
+  "us-seattle": {
+   "name": "Seattle",
+   "events": 2311,
    "parts": {
-    "Montgomery County, MD Building Permits (permit)": {
-     "events": 31,
-     "seconds": 2
+    "Seattle Building Permits (permit)": {
+     "events": 1390,
+     "seconds": 3
+    },
+    "seattle_new_licences": {
+     "events": 921,
+     "seconds": 1
+    }
+   }
+  },
+  "us-nola": {
+   "name": "New Orleans",
+   "events": 4044,
+   "parts": {
+    "New Orleans Building Permits (permit)": {
+     "events": 4044,
+     "seconds": 4
     }
    }
   },
@@ -37,81 +41,47 @@
    "parts": {
     "Baton Rouge Building Permits (permit)": {
      "events": 1872,
-     "seconds": 2
-    }
-   }
-  },
-  "us-chicago": {
-   "name": "Chicago",
-   "events": 12745,
-   "parts": {
-    "Chicago Building Permits (permit)": {
-     "events": 7925,
-     "seconds": 3
-    },
-    "Chicago Business Licenses (business)": {
-     "events": 1566,
-     "seconds": 1
-    },
-    "Chicago Food Inspections (inspection)": {
-     "events": 3254,
-     "seconds": 1
-    }
-   }
-  },
-  "us-la": {
-   "name": "Los Angeles",
-   "events": 18287,
-   "parts": {
-    "LADBS Building Permits (permit)": {
-     "events": 15131,
-     "seconds": 4
-    },
-    "LA Active Businesses (business)": {
-     "events": 1527,
-     "seconds": 0
-    },
-    "la_new_locations": {
-     "events": 1629,
-     "seconds": 0
-    }
-   }
-  },
-  "us-sf": {
-   "name": "San Francisco",
-   "events": 6584,
-   "parts": {
-    "SF Building Permits (permit)": {
-     "events": 3850,
-     "seconds": 2
-    },
-    "SF Registered Business Locations (business)": {
-     "events": 2083,
-     "seconds": 2
-    },
-    "SF Registered Business Locations (closure)": {
-     "events": 651,
      "seconds": 1
     }
    }
   },
   "us-norfolk": {
    "name": "Norfolk, VA",
-   "events": 2922,
+   "events": 2921,
    "parts": {
     "Norfolk, VA Building Permits (permit)": {
-     "events": 2922,
+     "events": 2921,
+     "seconds": 1
+    }
+   }
+  },
+  "ca-edmonton": {
+   "name": "Edmonton",
+   "events": 2419,
+   "parts": {
+    "Edmonton Building Permits (permit)": {
+     "events": 2419,
+     "seconds": 1
+    }
+   }
+  },
+  "us-boston": {
+   "name": "Boston",
+   "events": 9577,
+   "parts": {
+    "boston": {
+     "events": 9577,
      "seconds": 1
     }
    }
   },
   "ca-calgary": {
    "name": "Calgary",
-   "events": 6372,
+   "events": 6469,
    "parts": {
     "Calgary Building Permits (permit)": {
-     "events": 5546,
-     "seconds": 2
+     "events": 5643,
+     "seconds": 4
     },
     "calgary_new_businesses": {
      "events": 826,
@@ -119,57 +89,69 @@
     }
    }
   },
-  "us-austin": {
-   "name": "Austin",
-   "events": 12179,
+  "us-philly": {
+   "name": "Philadelphia",
+   "events": 15026,
    "parts": {
-    "Austin Issued Construction Permits (permit)": {
-     "events": 12179,
-     "seconds": 7
+    "philly_permits": {
+     "events": 11124,
+     "seconds": 1
+    },
+    "philly_licenses": {
+     "events": 3902,
+     "seconds": 0
     }
    }
   },
-  "us-boston": {
-   "name": "Boston",
-   "events": 9482,
+  "us-la": {
+   "name": "Los Angeles",
+   "events": 18269,
    "parts": {
-    "boston": {
-     "events": 9482,
+    "LADBS Building Permits (permit)": {
+     "events": 15113,
+     "seconds": 13
+    },
+    "LA Active Businesses (business)": {
+     "events": 1527,
+     "seconds": 1
+    },
+    "la_new_locations": {
+     "events": 1629,
      "seconds": 1
     }
    }
   },
-  "ca-edmonton": {
-   "name": "Edmonton",
-   "events": 2385,
+  "us-dc": {
+   "name": "Washington, DC",
+   "events": 4420,
    "parts": {
-    "Edmonton Building Permits (permit)": {
-     "events": 2385,
-     "seconds": 2
-    }
-   }
-  },
-  "us-philly": {
-   "name": "Philadelphia",
-   "events": 15030,
-   "parts": {
-    "philly_permits": {
-     "events": 11135,
-     "seconds": 3
+    "permits": {
+     "events": 3104,
+     "seconds": 7
     },
-    "philly_licenses": {
-     "events": 3895,
-     "seconds": 2
+    "dc_new_licences": {
+     "events": 1316,
+     "seconds": 1
     }
    }
   },
   "us-detroit": {
    "name": "Detroit",
-   "events": 1642,
+   "events": 1643,
    "parts": {
     "permits": {
-     "events": 1642,
-     "seconds": 4
+     "events": 1643,
+     "seconds": 13
+    }
+   }
+  },
+  "us-baltimore": {
+   "name": "Baltimore",
+   "events": 7555,
+   "parts": {
+    "permits": {
+     "events": 7555,
+     "seconds": 10
     }
    }
   },
@@ -182,17 +164,23 @@
     }
    }
   },
-  "us-dc": {
-   "name": "Washington, DC",
-   "events": 4587,
+  "us-raleigh": {
+   "name": "Raleigh",
+   "events": 5624,
    "parts": {
     "permits": {
-     "events": 3270,
-     "seconds": 6
-    },
-    "dc_new_licences": {
-     "events": 1317,
-     "seconds": 1
+     "events": 5624,
+     "seconds": 5
+    }
+   }
+  },
+  "us-minneapolis": {
+   "name": "Minneapolis",
+   "events": 10322,
+   "parts": {
+    "permits": {
+     "events": 10322,
+     "seconds": 12
     }
    }
   },
@@ -207,21 +195,11 @@
   },
   "us-columbus": {
    "name": "Columbus",
-   "events": 11301,
+   "events": 11447,
    "parts": {
     "permits": {
-     "events": 11301,
+     "events": 11447,
      "seconds": 5
-    }
-   }
-  },
-  "us-raleigh": {
-   "name": "Raleigh",
-   "events": 5624,
-   "parts": {
-    "permits": {
-     "events": 5624,
-     "seconds": 9
     }
    }
   },
@@ -234,13 +212,13 @@
     }
    }
   },
-  "us-baltimore": {
-   "name": "Baltimore",
-   "events": 7551,
+  "us-tampa": {
+   "name": "Tampa",
+   "events": 39,
    "parts": {
     "permits": {
-     "events": 7551,
-     "seconds": 10
+     "events": 39,
+     "seconds": 2
     }
    }
   },
@@ -256,20 +234,30 @@
   },
   "us-sanantonio": {
    "name": "San Antonio",
-   "events": 9392,
+   "events": 9384,
    "parts": {
     "permits": {
-     "events": 9392,
-     "seconds": 2
+     "events": 9384,
+     "seconds": 3
+    }
+   }
+  },
+  "us-miami": {
+   "name": "Miami-Dade",
+   "events": 5706,
+   "parts": {
+    "permits": {
+     "events": 5706,
+     "seconds": 13
     }
    }
   },
   "us-pittsburgh": {
    "name": "Pittsburgh",
-   "events": 2468,
+   "events": 2494,
    "parts": {
     "permits": {
-     "events": 2468,
+     "events": 2494,
      "seconds": 1
     }
    }
@@ -283,16 +271,6 @@
     }
    }
   },
-  "us-tampa": {
-   "name": "Tampa",
-   "events": 32,
-   "parts": {
-    "permits": {
-     "events": 32,
-     "seconds": 4
-    }
-   }
-  },
   "us-sanjose": {
    "name": "San Jose",
    "events": 0,
@@ -302,46 +280,36 @@
     }
    }
   },
-  "us-miami": {
-   "name": "Miami-Dade",
-   "events": 5706,
-   "parts": {
-    "permits": {
-     "events": 5706,
-     "seconds": 11
-    }
-   }
-  },
   "us-ny": {
    "name": "New York State",
-   "events": 18076,
+   "events": 17660,
    "parts": {
     "ny_corporations": {
-     "events": 18076,
-     "seconds": 4
-    }
-   }
-  },
-  "us-co": {
-   "name": "Colorado",
-   "events": 12036,
-   "parts": {
-    "co_entities": {
-     "events": 12036,
-     "seconds": 5
+     "events": 17660,
+     "seconds": 3
     }
    }
   },
   "us-tx": {
    "name": "Texas",
-   "events": 16673,
+   "events": 16049,
    "parts": {
     "tx_sales_tax": {
-     "events": 14302,
-     "seconds": 21
+     "events": 13676,
+     "seconds": 1
     },
     "tx_tabc": {
-     "events": 2371,
+     "events": 2373,
+     "seconds": 3
+    }
+   }
+  },
+  "us-co": {
+   "name": "Colorado",
+   "events": 11749,
+   "parts": {
+    "co_entities": {
+     "events": 11749,
      "seconds": 2
     }
    }
@@ -352,35 +320,25 @@
    "parts": {
     "permits": {
      "events": 0,
-     "seconds": 29
-    }
-   }
-  },
-  "us-minneapolis": {
-   "name": "Minneapolis",
-   "events": 10323,
-   "parts": {
-    "permits": {
-     "events": 10323,
-     "seconds": 67
+     "seconds": 72
     }
    }
   },
   "us-nyc": {
    "name": "New York",
-   "events": 89360,
+   "events": 89931,
    "parts": {
     "permits": {
-     "events": 44557,
-     "seconds": 10
+     "events": 45130,
+     "seconds": 41
     },
     "restaurants": {
-     "events": 10853,
-     "seconds": 2
+     "events": 10851,
+     "seconds": 4
     },
     "property_records": {
      "events": 32495,
-     "seconds": 78
+     "seconds": 79
     },
     "nyc_new_licences": {
      "events": 1455,
@@ -390,176 +348,218 @@
   },
   "gb-se": {
    "name": "South East England",
-   "events": 12460,
+   "events": 12305,
    "parts": {
     "fsa": {
-     "events": 7255,
-     "seconds": 45
+     "events": 7250,
+     "seconds": 18
     },
     "companies_house": {
-     "events": 5205,
-     "seconds": 82
+     "events": 5055,
+     "seconds": 35
     }
    }
   },
   "gb-london": {
    "name": "London",
-   "events": 20190,
+   "events": 19927,
    "parts": {
     "fsa": {
-     "events": 9892,
-     "seconds": 32
+     "events": 9911,
+     "seconds": 14
     },
     "companies_house": {
-     "events": 10298,
-     "seconds": 97
-    }
-   }
-  },
-  "gb-em": {
-   "name": "East Midlands",
-   "events": 6455,
-   "parts": {
-    "fsa": {
-     "events": 3999,
-     "seconds": 28
-    },
-    "companies_house": {
-     "events": 2456,
-     "seconds": 80
+     "events": 10016,
+     "seconds": 92
     }
    }
   },
   "gb-east": {
    "name": "East of England",
-   "events": 8813,
+   "events": 8684,
    "parts": {
     "fsa": {
-     "events": 5139,
-     "seconds": 31
+     "events": 5134,
+     "seconds": 14
     },
     "companies_house": {
-     "events": 3674,
-     "seconds": 79
+     "events": 3550,
+     "seconds": 16
     }
    }
   },
   "gb-wm": {
    "name": "West Midlands",
-   "events": 9885,
+   "events": 9766,
    "parts": {
     "fsa": {
      "events": 5779,
-     "seconds": 9
+     "seconds": 26
     },
     "companies_house": {
-     "events": 4106,
-     "seconds": 69
+     "events": 3987,
+     "seconds": 0
+    }
+   }
+  },
+  "gb-em": {
+   "name": "East Midlands",
+   "events": 6382,
+   "parts": {
+    "fsa": {
+     "events": 3997,
+     "seconds": 29
+    },
+    "companies_house": {
+     "events": 2385,
+     "seconds": 0
+    }
+   }
+  },
+  "us-austin": {
+   "name": "Austin",
+   "events": 12186,
+   "parts": {
+    "Austin Issued Construction Permits (permit)": {
+     "events": 12186,
+     "seconds": 187
+    }
+   }
+  },
+  "us-sf": {
+   "name": "San Francisco",
+   "events": 6576,
+   "parts": {
+    "SF Building Permits (permit)": {
+     "events": 3850,
+     "seconds": 2
+    },
+    "SF Registered Business Locations (business)": {
+     "events": 2078,
+     "seconds": 186
+    },
+    "SF Registered Business Locations (closure)": {
+     "events": 648,
+     "seconds": 1
+    }
+   }
+  },
+  "us-chicago": {
+   "name": "Chicago",
+   "events": 12740,
+   "parts": {
+    "Chicago Building Permits (permit)": {
+     "events": 7920,
+     "seconds": 190
+    },
+    "Chicago Business Licenses (business)": {
+     "events": 1566,
+     "seconds": 1
+    },
+    "Chicago Food Inspections (inspection)": {
+     "events": 3254,
+     "seconds": 2
     }
    }
   },
   "gb-nw": {
    "name": "North West England",
-   "events": 13480,
+   "events": 13359,
    "parts": {
     "fsa": {
-     "events": 8345,
-     "seconds": 11
+     "events": 8384,
+     "seconds": 41
     },
     "companies_house": {
-     "events": 5135,
-     "seconds": 51
+     "events": 4975,
+     "seconds": 0
     }
    }
   },
   "gb-ne": {
    "name": "North East England",
-   "events": 3650,
+   "events": 3603,
    "parts": {
     "fsa": {
-     "events": 2446,
-     "seconds": 21
+     "events": 2445,
+     "seconds": 16
     },
     "companies_house": {
-     "events": 1204,
-     "seconds": 0
-    }
-   }
-  },
-  "fr": {
-   "name": "France",
-   "events": 74293,
-   "parts": {
-    "bodacc": {
-     "events": 51769,
-     "seconds": 108
-    },
-    "alimconfiance": {
-     "events": 9650,
-     "seconds": 3
-    },
-    "sirene_paris": {
-     "events": 0,
-     "seconds": 0
-    },
-    "sitadel": {
-     "events": 12874,
-     "seconds": 47
-    }
-   }
-  },
-  "gb-ni": {
-   "name": "Northern Ireland",
-   "events": 2259,
-   "parts": {
-    "fsa": {
-     "events": 1669,
-     "seconds": 29
-    },
-    "companies_house": {
-     "events": 590,
-     "seconds": 0
-    }
-   }
-  },
-  "us-seattle": {
-   "name": "Seattle",
-   "events": 2304,
-   "parts": {
-    "Seattle Building Permits (permit)": {
-     "events": 1392,
-     "seconds": 1
-    },
-    "seattle_new_licences": {
-     "events": 912,
-     "seconds": 184
-    }
-   }
-  },
-  "gb-wales": {
-   "name": "Wales",
-   "events": 4545,
-   "parts": {
-    "fsa": {
-     "events": 3308,
-     "seconds": 31
-    },
-    "companies_house": {
-     "events": 1237,
+     "events": 1158,
      "seconds": 0
     }
    }
   },
   "gb-yh": {
    "name": "Yorkshire",
-   "events": 8787,
+   "events": 8701,
    "parts": {
     "fsa": {
-     "events": 5835,
-     "seconds": 31
+     "events": 5837,
+     "seconds": 30
     },
     "companies_house": {
-     "events": 2952,
+     "events": 2864,
+     "seconds": 0
+    }
+   }
+  },
+  "gb-ni": {
+   "name": "Northern Ireland",
+   "events": 2231,
+   "parts": {
+    "fsa": {
+     "events": 1669,
+     "seconds": 19
+    },
+    "companies_house": {
+     "events": 562,
+     "seconds": 0
+    }
+   }
+  },
+  "fr": {
+   "name": "France",
+   "events": 73633,
+   "parts": {
+    "bodacc": {
+     "events": 51715,
+     "seconds": 113
+    },
+    "alimconfiance": {
+     "events": 9247,
+     "seconds": 4
+    },
+    "sirene_paris": {
+     "events": 0,
+     "seconds": 0
+    },
+    "sitadel": {
+     "events": 12671,
+     "seconds": 52
+    }
+   }
+  },
+  "dk": {
+   "name": "Denmark",
+   "events": 10461,
+   "parts": {
+    "dk_smiley": {
+     "events": 10461,
+     "seconds": 12
+    }
+   }
+  },
+  "gb-sw": {
+   "name": "South West England",
+   "events": 7026,
+   "parts": {
+    "fsa": {
+     "events": 4707,
+     "seconds": 41
+    },
+    "companies_house": {
+     "events": 2319,
      "seconds": 0
     }
    }
@@ -574,81 +574,71 @@
     }
    }
   },
-  "ca-vancouver": {
-   "name": "Vancouver",
-   "events": 948,
-   "parts": {
-    "vancouver_permits": {
-     "events": 948,
-     "seconds": 7
-    }
-   }
-  },
-  "dk": {
-   "name": "Denmark",
-   "events": 10463,
-   "parts": {
-    "dk_smiley": {
-     "events": 10463,
-     "seconds": 10
-    }
-   }
-  },
-  "gb-sw": {
-   "name": "South West England",
-   "events": 7099,
+  "gb-wales": {
+   "name": "Wales",
+   "events": 4497,
    "parts": {
     "fsa": {
-     "events": 4712,
-     "seconds": 39
+     "events": 3304,
+     "seconds": 41
     },
     "companies_house": {
-     "events": 2387,
+     "events": 1193,
      "seconds": 0
+    }
+   }
+  },
+  "ca-vancouver": {
+   "name": "Vancouver",
+   "events": 978,
+   "parts": {
+    "vancouver_permits": {
+     "events": 978,
+     "seconds": 3
     }
    }
   },
   "gb-scotland": {
    "name": "Scotland",
-   "events": 12398,
+   "events": 12321,
    "parts": {
     "fsa": {
      "events": 10023,
-     "seconds": 41
+     "seconds": 40
     },
     "companies_house": {
-     "events": 2375,
+     "events": 2298,
      "seconds": 0
     }
    }
   },
   "ie": {
    "name": "Ireland",
-   "events": 7277,
+   "events": 7266,
    "parts": {
     "ireland_planning": {
-     "events": 7277,
+     "events": 7266,
      "seconds": 4
-    }
-   }
-  },
-  "us-ct": {
-   "name": "Connecticut",
-   "events": 3360,
-   "parts": {
-    "ct_new_businesses": {
-     "events": 3360,
-     "seconds": 1
     }
    }
   },
   "es-madrid": {
    "name": "Madrid",
-   "events": 1583,
+   "events": 1560,
    "parts": {
     "madrid_licences": {
-     "events": 1583,
+     "events": 1560,
      "seconds": 17
+    }
+   }
+  },
+  "us-montgomery": {
+   "name": "Montgomery County, MD",
+   "events": 31,
+   "parts": {
+    "Montgomery County, MD Building Permits (permit)": {
+     "events": 31,
+     "seconds": 252
     }
    }
   },
@@ -658,7 +648,27 @@
    "parts": {
     "montreal_permits": {
      "events": 4776,
-     "seconds": 22
+     "seconds": 24
+    }
+   }
+  },
+  "us-ct": {
+   "name": "Connecticut",
+   "events": 3246,
+   "parts": {
+    "ct_new_businesses": {
+     "events": 3246,
+     "seconds": 5
+    }
+   }
+  },
+  "fi": {
+   "name": "Finland",
+   "events": 2173,
+   "parts": {
+    "fi_new_companies": {
+     "events": 2173,
+     "seconds": 43
     }
    }
   },
@@ -674,31 +684,21 @@
   },
   "lv": {
    "name": "Latvia",
-   "events": 375,
+   "events": 360,
    "parts": {
     "latvia_new_companies": {
-     "events": 375,
+     "events": 360,
      "seconds": 24
-    }
-   }
-  },
-  "fi": {
-   "name": "Finland",
-   "events": 2185,
-   "parts": {
-    "fi_new_companies": {
-     "events": 2185,
-     "seconds": 43
     }
    }
   },
   "ee": {
    "name": "Estonia",
-   "events": 1679,
+   "events": 1629,
    "parts": {
     "ee_new_companies": {
-     "events": 1679,
-     "seconds": 112
+     "events": 1629,
+     "seconds": 113
     }
    }
   },
@@ -708,70 +708,74 @@
    "parts": {
     "singapore_new_companies": {
      "events": 0,
-     "seconds": 286
+     "seconds": 259
     }
    },
    "reused": "2026-11-24 21:26 UTC"
   },
   "nl": {
    "name": "Netherlands",
-   "events": 49218,
+   "events": 49226,
    "parts": {
     "dutch_construction": {
-     "events": 49218,
-     "seconds": 412
+     "events": 49226,
+     "seconds": 415
     }
    }
   },
   "ch": {
    "name": "Switzerland",
-   "events": 8669,
+   "events": 8320,
    "parts": {
     "swiss_register": {
-     "events": 8669,
-     "seconds": 550
+     "events": 8320,
+     "seconds": 543
     }
    }
   },
   "no": {
    "name": "Norway",
-   "events": 4343,
+   "events": 5378,
    "parts": {
     "brreg_new_units": {
-     "events": 4343,
-     "seconds": 1330
+     "events": 5378,
+     "seconds": 1166
     }
    }
   }
  },
- "minutes": 25.1,
+ "minutes": 22.8,
  "log_tail": [
-  "   history: 5770 records seen for the first time today (323988 remembered)",
-  "######## done fr: 74293 events",
+  "   history: 28 records seen for the first time today (18829 remembered)",
+  "######## done gb-yh: 8701 events",
   "######## start dk · Denmark",
   "\n== Denmark smiley food controls",
   "   Northern Ireland: 11 authorities, 1669 events (242 new businesses awaiting inspection)",
-  "   history: 60 records seen for the first time today (4829 remembered)",
-  "######## done gb-ni: 2259 events",
+  "   history: 6 records seen for the first time today (4835 remembered)",
+  "######## done gb-ni: 2231 events",
   "######## start fi · Finland",
   "\n== Finland: companies registered in the last 30 days (PRH)",
-  "   licences: 1266",
-  "   geocode cache: 917 of 925 addresses already known",
-  "   census geocoded 8 of 8 new addresses",
-  "   located 912 of 925",
-  "   history: 29 records seen for the first time today (4192 remembered)",
-  "######## done us-seattle: 2304 events",
+  "   geocoded 13119 of 13678",
+  "   located 13119",
+  "   history: 5556 records seen for the first time today (329544 remembered)",
+  "   totalResults: 2210, page size 100",
+  "######## done fr: 73633 events",
   "######## start ee · Estonia",
   "\n== Estonia: companies first entered in the last 30 days (e-Business Register)",
-  "   totalResults: 2221, page size 100",
-  "   Wales: 22 authorities, 3308 events (1334 new businesses awaiting inspection)",
-  "   history: 53 records seen for the first time today (9701 remembered)",
-  "   Yorkshire and Humberside: 16 authorities, 5835 events (2725 new businesses awaiting inspection)",
-  "######## done gb-wales: 4545 events",
+  "   https://pub.fvst.dk/publikationer/Smileydata.xml: 59937896 bytes",
+  "   new sub-units: 10000",
+  "   58918 businesses, 10461 controls in the last 90 days (date sample: '12/15/2026')",
+  "   rows: 382864; columns: ['nimi', 'ariregistri_kood', 'ettevotja_oiguslik_vorm', 'ettevotja_oigusliku_vormi_alaliik', 'kmkr_nr', 'ettevotja_staatus', 'ettevotja_staatus_tekstina', 'ettevotja_esmakande_kpv', 'ettevotja_aadress', 'asukoht_ettevotja_aadressis', 'asukoha_ehak_kood', 'asukoha_ehak_tekstina', 'indeks_ettevotja_aadressis', 'ads_adr_id', 'ads_ads_oid', 'ads_normaliseeritud_taisaadress', 'teabesysteemi_link']",
+  "   new: 2061; after leaving out shared virtual-office addresses: 1629",
+  "   GeoNames postcode centres: 1159",
+  "   located 10461",
+  "   history: 0 records seen for the first time today (19854 remembered)",
+  "######## done dk: 10461 events",
   "######## start ca-vancouver · Vancouver",
   "\n== Vancouver issued building permits",
-  "   history: 162 records seen for the first time today (18801 remembered)",
-  "######## done gb-yh: 8787 events",
+  "   South West: 27 authorities, 4707 events (1412 new businesses awaiting inspection)",
+  "   history: 37 records seen for the first time today (16071 remembered)",
+  "######## done gb-sw: 7026 events",
   "######## start ca-winnipeg · Winnipeg",
   "\n== Winnipeg building permits",
   "   permits: 1997",
@@ -779,92 +783,88 @@
   "######## done ca-winnipeg: 1991 events",
   "######## start sg · Singapore",
   "\n== Singapore newly registered entities (ACRA)",
-  "   rows: 382864; columns: ['nimi', 'ariregistri_kood', 'ettevotja_oiguslik_vorm', 'ettevotja_oigusliku_vormi_alaliik', 'kmkr_nr', 'ettevotja_staatus', 'ettevotja_staatus_tekstina', 'ettevotja_esmakande_kpv', 'ettevotja_aadress', 'asukoht_ettevotja_aadressis', 'asukoha_ehak_kood', 'asukoha_ehak_tekstina', 'indeks_ettevotja_aadressis', 'ads_adr_id', 'ads_ads_oid', 'ads_normaliseeritud_taisaadress', 'teabesysteemi_link']",
-  "   new: 2124; after leaving out shared virtual-office addresses: 1679",
-  "   https://pub.fvst.dk/publikationer/Smileydata.xml: 59932278 bytes",
-  "   58909 businesses, 10463 controls in the last 90 days (date sample: '12/14/2023')",
-  "   GeoNames postcode centres: 1159",
-  "   951 permits",
-  "   history: 10 records seen for the first time today (1639 remembered)",
-  "   located 10463",
-  "######## done ca-vancouver: 948 events",
+  "   Wales: 22 authorities, 3304 events (1334 new businesses awaiting inspection)",
+  "   history: 11 records seen for the first time today (9712 remembered)",
+  "######## done gb-wales: 4497 events",
   "######## start ch · Switzerland",
   "\n== Switzerland SHAB commercial register: new entries and deletions",
-  "   history: 7 records seen for the first time today (19854 remembered)",
-  "######## done dk: 10463 events",
+  "   981 permits",
+  "   history: 32 records seen for the first time today (1671 remembered)",
+  "######## done ca-vancouver: 978 events",
   "######## start ie · Ireland",
   "\n== Ireland national planning applications",
-  "   South West: 27 authorities, 4712 events (1417 new businesses awaiting inspection)",
-  "   history: 132 records seen for the first time today (16034 remembered)",
-  "######## done gb-sw: 7099 events",
-  "######## start ca-montreal · Montréal",
-  "\n== Montreal building permits",
   "   fields: OBJECTID, PlanningAuthority, ApplicationNumber, DevelopmentDescription, DevelopmentAddress, DevelopmentPostcode, ITMEasting, ITMNorthing, ApplicationStatus, ApplicationType, ApplicantForename, ApplicantSurname, ApplicantAddress, Decision, LandUseCode, AreaofSite, NumResidentialUnits, OneOffHouse, FloorArea, ReceivedDate, WithdrawnDate, DecisionDate, DecisionDueDate, GrantDate, ExpiryDate, AppealRefNumber, AppealStatus, AppealDecision, AppealDecisionDate, AppealSubmittedDate, FIRequestDate, FIRecDate, LinkAppDetails, OneOffKPI, ETL_DATE, SiteId, ORIG_FID",
   "   Scotland: 32 authorities, 10023 events (6885 new businesses awaiting inspection)",
-  "   history: 228 records seen for the first time today (21582 remembered)",
-  "######## done gb-scotland: 12398 events",
+  "   history: 18 records seen for the first time today (21600 remembered)",
+  "######## done gb-scotland: 12321 events",
+  "######## start ca-montreal · Montréal",
+  "\n== Montreal building permits",
+  "   7266 applications",
+  "   history: 0 records seen for the first time today (13209 remembered)",
+  "######## done ie: 7266 events",
   "######## start es-madrid · Madrid",
   "\n== Madrid urban planning licences granted",
-  "   7277 applications",
-  "   history: 0 records seen for the first time today (13209 remembered)",
-  "######## done ie: 7277 events",
-  "######## start us-ct · Connecticut",
-  "\n== Connecticut business registry: new registrations",
-  "   registrations: 3820",
-  "   3450 with a street address (shared registered-agent addresses left out)",
-  "   geocode cache: 3355 of 3450 addresses already known",
-  "   census geocoded 93 of 95 new addresses",
-  "   located 3360",
-  "   history: 106 records seen for the first time today (11059 remembered)",
-  "######## done us-ct: 3360 events",
-  "######## start lv · Latvia",
-  "\n== Latvia Register of Enterprises: new registrations",
-  "   new sub-units: 10000",
-  "   new: 5144; after leaving out shared corporate-secretary addresses: 2841",
-  "   register rows: 491426; columns: ['regcode', 'sepa', 'name', 'name_before_quotes', 'name_in_quotes', 'name_after_quotes', 'without_quotes', 'regtype', 'regtype_text', 'type', 'type_text', 'registered', 'terminated', 'closed', 'address', 'index', 'addressid', 'region', 'city', 'atvk', 'reregistration_term']",
-  "   new: 902 (shared addresses left out)",
+  "   new: 4849; after leaving out shared corporate-secretary addresses: 2708",
   "   address points: 214351; columns: ['COD_VIA', 'VIA_CLASE', 'VIA_PAR', 'VIA_NOMBRE', 'VIA_NOMBRE_ACENTOS', 'CLASE_APP', 'NUMERO', 'CALIFICADOR', 'TIPO_NDP', 'COD_NDP', 'DISTRITO', 'BARRIO', 'COD_POSTAL', 'UTMX_ED', 'UTMY_ED', 'UTMX_ETRS', 'UTMY_ETRS', 'LATITUD', 'LONGITUD', 'ANGULO_ROTULACION']",
   "   sample address point: ['31076880', '448983,15', '4476500,95', \"40°26'15.32'' N\", \"3°36'5.49'' W\"]",
-  "   licences in the last 180 days: 1630, located 1583 (latest 2026-11-30)",
-  "   history: 0 records seen for the first time today (2221 remembered)",
-  "######## done es-madrid: 1583 events",
-  "######## start au-melbourne · Melbourne",
-  "\n== Melbourne development activity monitor",
   "   sql not available (https://donnees.montreal.ca/api/3/action/datastore_search_sql?sql=SELECT+%2A+FROM+%225232a72d-235a-4); paging newest first",
+  "   licences in the last 180 days: 1607, located 1560 (latest 2026-11-30)",
+  "   history: 0 records seen for the first time today (2221 remembered)",
+  "######## done es-madrid: 1560 events",
+  "######## start us-ct · Connecticut",
+  "\n== Connecticut business registry: new registrations",
+  "   registrations: 3679",
+  "   3331 with a street address (shared registered-agent addresses left out)",
+  "   geocode cache: 3308 of 3331 addresses already known",
+  "   Montgomery County, MD: using dataset jf73-mva3 'Sewage Disposal Permits'",
+  "   Montgomery County, MD Montgomery County, MD Building Permits (permit): 31",
+  "   -> 31 located events of 31 rows",
+  "   history: 0 records seen for the first time today (906 remembered)",
+  "######## done us-montgomery: 31 events",
+  "######## start lv · Latvia",
+  "\n== Latvia Register of Enterprises: new registrations",
   "   4779 permits",
   "   history: 0 records seen for the first time today (8718 remembered)",
   "######## done ca-montreal: 4776 events",
+  "######## start au-melbourne · Melbourne",
+  "\n== Melbourne development activity monitor",
+  "   census geocoded 22 of 23 new addresses",
+  "   located 3246",
+  "   history: 27 records seen for the first time today (11086 remembered)",
+  "######## done us-ct: 3246 events",
   "######## start nl · Netherlands",
   "\n== Netherlands: buildings under construction (BAG)",
+  "   postcode layer postialue:pno_2026: 3018 areas",
+  "   postcode properties: id, objectid, posti_alue, vuosi, nimi, namn, kunta, kuntanro, pinta_ala",
+  "   companies: 2210; postcode areas: 3018",
+  "   located 2173",
   "   326 projects",
   "   history: 0 records seen for the first time today (343 remembered)",
   "######## done au-melbourne: 326 events",
+  "   history: 73 records seen for the first time today (6695 remembered)",
+  "######## done fi: 2173 events",
+  "   register rows: 491426; columns: ['regcode', 'sepa', 'name', 'name_before_quotes', 'name_in_quotes', 'name_after_quotes', 'without_quotes', 'regtype', 'regtype_text', 'type', 'type_text', 'registered', 'terminated', 'closed', 'address', 'index', 'addressid', 'region', 'city', 'atvk', 'reregistration_term']",
+  "   new: 859 (shared addresses left out)",
+  "   publications: 5141 new, 3280 deletions",
   "   building addresses: 611795; columns: ['KODS', 'TIPS_CD', 'STATUSS', 'APSTIPR', 'APST_PAK', 'VKUR_CD', 'VKUR_TIPS', 'NOSAUKUMS', 'SORT_NOS', 'ATRIB', 'PNOD_CD', 'DAT_SAK', 'DAT_MOD', 'DAT_BEIG', 'FOR_BUILD', 'PLAN_ADR', 'STD', 'KOORD_X', 'KOORD_Y', 'DD_N', 'DD_E']",
-  "   located 375",
+  "   located 360",
   "   history: 0 records seen for the first time today (1244 remembered)",
-  "######## done lv: 375 events",
-  "   postcode layer postialue:pno_2026: 3018 areas",
-  "   postcode properties: id, objectid, posti_alue, vuosi, nimi, namn, kunta, kuntanro, pinta_ala",
-  "   companies: 2221; postcode areas: 3018",
-  "   located 2185",
-  "   history: 0 records seen for the first time today (6622 remembered)",
-  "######## done fi: 2185 events",
-  "   publications: 5357 new, 3419 deletions",
-  "   located 1679",
-  "   history: 64 records seen for the first time today (5719 remembered)",
-  "######## done ee: 1679 events",
+  "######## done lv: 360 events",
+  "   located 1629",
+  "   history: 0 records seen for the first time today (5719 remembered)",
+  "######## done ee: 1629 events",
   "   located 0",
   "   [sg] no events today; keeping the last published data (2149 events, 2026-11-24 21:26 UTC)",
-  "   49218 buildings under construction",
-  "   history: 75 records seen for the first time today (58753 remembered)",
-  "######## done nl: 49218 events",
-  "   exact addresses: 1697; postcode fallback for 2292 postcodes",
-  "   located 8669 of 8776",
+  "   49226 buildings under construction",
+  "   history: 9 records seen for the first time today (58762 remembered)",
+  "######## done nl: 49226 events",
+  "   exact addresses: 1698; postcode fallback for 2286 postcodes",
+  "   located 8320 of 8421",
   "   history: 0 records seen for the first time today (22737 remembered)",
-  "######## done ch: 8669 events",
-  "   located 4343 of 9631",
-  "   history: 462 records seen for the first time today (26063 remembered)",
-  "######## done no: 4343 events",
-  "   US geocode cache: 170513 addresses saved"
+  "######## done ch: 8320 events",
+  "   located 5378 of 9640",
+  "   history: 644 records seen for the first time today (26707 remembered)",
+  "######## done no: 5378 events",
+  "   US geocode cache: 170713 addresses saved"
  ]
 }
